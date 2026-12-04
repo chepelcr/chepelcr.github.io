@@ -1,8 +1,8 @@
 {
   "siteUrl": "https://jcampos.dev",
   "defaultTitle": {
-    "es": "José Pablo Campos Solano - Solutions Architect | Java Spring Boot & Python Expert",
-    "en": "José Pablo Campos Solano - Solutions Architect | Java Spring Boot & Python Expert"
+    "es": "José Pablo Campos Solano - Ingeniero de Software Web Senior | React, TypeScript, Node y desarrollo con IA",
+    "en": "José Pablo Campos Solano - Senior Web Software Engineer | React, TypeScript, Node & AI-assisted development"
   },
   "defaultDescription": {
     "es": "Arquitecto de Soluciones especializado en Java Spring Boot, Python, AWS y microservicios. Certificado AWS Solutions Architect con experiencia en sistemas ERP y APIs REST en Costa Rica.",
@@ -17,8 +17,8 @@
   "routes": {
     "home": {
       "title": {
-        "es": "José Pablo Campos Solano - Solutions Architect | Java Spring Boot & Python",
-        "en": "José Pablo Campos Solano - Solutions Architect | Java Spring Boot & Python"
+        "es": "José Pablo Campos Solano - Ingeniero de Software Web Senior | React, TypeScript, Node y desarrollo con IA",
+        "en": "José Pablo Campos Solano - Senior Web Software Engineer | React, TypeScript, Node & AI-assisted development"
       },
       "description": {
         "es": "Arquitecto de Soluciones especializado en Java Spring Boot, Python, AWS y microservicios. AWS Certified Solutions Architect con experiencia en sistemas ERP.",

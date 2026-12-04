@@ -13,9 +13,9 @@
   "theme.system": "Sistema",
 
   "hero.greeting": "¡Hola! Soy",
-  "hero.title": "Ingeniero de Software",
-  "hero.subtitle": "BackEnd Developer",
-  "hero.description": "Desarrollador de software especializado en soluciones Backend con Java, Python y AWS. Creando sistemas escalables que impulsan el crecimiento empresarial.",
+  "hero.title": "Ingeniero de Software Web Senior · Desarrollo Asistido por IA",
+  "hero.subtitle": "React · TypeScript · Node · AWS",
+  "hero.description": "Construyo y opero software web de punta a punta —SDKs, design systems y plataformas white-label multi-tenant— dirigiendo agentes de IA como método principal de implementación y respondiendo por lo que llega a producción.",
   "hero.photoAlt": "Perfil Profesional",
   "hero.contactMe": "Contáctame",
   "hero.downloadCV": "Descargar CV",

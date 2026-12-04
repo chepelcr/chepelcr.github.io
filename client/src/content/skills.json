@@ -49,12 +49,12 @@
   ],
   "pdf": {
     "groups": [
-      { "labelKey": "cv.skills.programming", "items": ["Python", "Java", "JavaScript", "TypeScript", "PHP"] },
-      { "labelKey": "cv.skills.frameworks", "items": ["Spring Boot", "FastAPI", "Flask", "React", "Node.js"] },
-      { "labelKey": "cv.skills.cloud", "items": ["AWS Lambda", "CloudFormation", "SAM", "Docker", "API Gateway", "S3", "SQS", "EventBridge"] },
-      { "labelKey": "cv.skills.databases", "items": ["PostgreSQL", "MySQL", "Redis", "Oracle"] },
-      { "labelKey": "cv.skills.tools", "items": ["Git", "CI/CD", "CodePipeline", "Linux", "Postman"] },
-      { "labelKey": "cv.skills.ai", "items": ["Azure AI Foundry", "Amazon Q", "Claude Code", "pandas"] }
+      { "labelKey": "cv.skills.programming", "items": ["TypeScript", "JavaScript", "Python", "Java", "SQL"] },
+      { "labelKey": "cv.skills.frameworks", "items": ["React", "Node.js", "Express", "Vite", "Tailwind CSS", "FastAPI", "Spring Boot"] },
+      { "labelKey": "cv.skills.ai", "items": ["Claude Code", "AI coding agents", "MCP", "Prompt & spec writing", "Azure AI Foundry", "Amazon Q"] },
+      { "labelKey": "cv.skills.cloud", "items": ["AWS Lambda", "API Gateway", "Cognito", "SigV4", "CloudFormation", "SAM", "S3", "SQS", "EventBridge", "Docker"] },
+      { "labelKey": "cv.skills.tools", "items": ["GitHub Actions", "CI/CD", "Vitest", "Testing Library", "Playwright", "pnpm", "Git", "Linux"] },
+      { "labelKey": "cv.skills.databases", "items": ["PostgreSQL", "Drizzle ORM", "Redis", "MySQL"] }
     ]
   }
 }

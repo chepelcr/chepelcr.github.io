@@ -1,5 +1,146 @@
 [
   {
+    "id": "tsuru",
+    "title": { "es": "Tsuru — Plataforma white-label multi-tenant", "en": "Tsuru — Multi-tenant white-label platform" },
+    "description": {
+      "es": "POS, facturación electrónica y storefronts con la marca de cada organización. Cada tienda corre bajo el dominio, logo, tema y datos de contacto del cliente, servida por un SDK TypeScript versionado y una API Express/TypeScript en Lambda con RBAC por organización.",
+      "en": "POS, e-invoicing and storefronts carrying each organization's brand. Every store runs under the customer's domain, logo, theme and contact data, served by a versioned TypeScript SDK and an Express/TypeScript API on Lambda with per-organization RBAC."
+    },
+    "type": "SaaS Platform",
+    "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "AWS Lambda",
+      "Cognito",
+      "SigV4",
+      "PostgreSQL",
+      "Drizzle ORM",
+      "GitHub Actions"
+    ],
+    "features": [
+      {
+        "es": "SDK TypeScript publicado (v2.2) consumido por los storefronts white-label",
+        "en": "Published TypeScript SDK (v2.2) consumed by the white-label storefronts"
+      },
+      {
+        "es": "Resolución de organización por subdominio y marca por cliente",
+        "en": "Subdomain-to-organization resolution and per-customer branding"
+      },
+      {
+        "es": "Design system con tokens y componentes React publicado en GitHub Packages",
+        "en": "Design system with tokens and React components published to GitHub Packages"
+      },
+      {
+        "es": "API pública firmada con SigV4 para visitantes anónimos",
+        "en": "SigV4-signed public API for anonymous visitors"
+      }
+    ],
+    "githubUrl": "https://github.com/chepelcr/tsuru-storefront-sdk",
+    "liveUrl": "https://app.tsuru.jcampos.dev",
+    "accessMode": "link",
+    "featured": true,
+    "includeInCv": true,
+    "order": 1,
+    "iconName": "briefcase"
+  },
+  {
+    "id": "sokol",
+    "title": { "es": "Sóköl — Asistente de normativa NFPA con IA", "en": "Sóköl — AI NFPA fire-code assistant" },
+    "description": {
+      "es": "Producto en producción para ingenieros de protección contra incendios: un filtro determinista de reglas NFPA combinado con un agente de IA (Azure AI Foundry). Landing, app y consola separadas que comparten un design system versionado.",
+      "en": "Production product for fire-protection engineers: a deterministic NFPA rule filter combined with an AI agent (Azure AI Foundry). Separate landing, app and admin console sharing a versioned design system."
+    },
+    "type": "AI Product",
+    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
+    "technologies": ["React", "TypeScript", "Vite", "Tailwind CSS", "Vitest", "Azure AI Foundry", "FastAPI", "Cognito"],
+    "features": [
+      {
+        "es": "Demo pública de IA con límite de evaluaciones por visitante",
+        "en": "Public AI demo with per-visitor evaluation limits"
+      },
+      {
+        "es": "Errores tipados para cuotas (402/429) y respuestas del agente normalizadas",
+        "en": "Typed quota errors (402/429) and normalized agent responses"
+      },
+      {
+        "es": "Design system por tag de Git (v0.5) consumido por tres aplicaciones",
+        "en": "Git-tagged design system (v0.5) consumed by three applications"
+      },
+      {
+        "es": "Build que falla si el bundle público lleva configuración sensible",
+        "en": "Build fails if the public bundle carries sensitive config"
+      }
+    ],
+    "githubUrl": "https://github.com/Pacific-Code-Labs/sokol-app",
+    "liveUrl": "https://sokol.jcampos.dev",
+    "accessMode": "link",
+    "featured": true,
+    "includeInCv": true,
+    "order": 2,
+    "iconName": "bot"
+  },
+  {
+    "id": "ujto",
+    "title": {
+      "es": "Ujtö — Producto con landing, app y escritorio",
+      "en": "Ujtö — Product with landing, app and desktop"
+    },
+    "description": {
+      "es": "Producto bilingüe con landing estática prerenderizada para SEO, app web, aplicación de escritorio y design system propio. El contenido publicado se carga desde una API pública con un respaldo empaquetado si la API falla.",
+      "en": "Bilingual product with an SEO-prerendered static landing, web app, desktop app and its own design system. Published content loads from a public API with a bundled fallback when the API is down."
+    },
+    "type": "Web Product",
+    "image": "https://images.unsplash.com/photo-1546410531-bb4caa6b424d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
+    "technologies": ["React", "TypeScript", "Vite", "pnpm", "GitHub Actions"],
+    "features": [
+      {
+        "es": "Respaldo de contenido cuando la API no está disponible",
+        "en": "Content fallback when the API is unavailable"
+      },
+      { "es": "Chequeos de CI de i18n y texto sin hardcodear", "en": "CI checks for i18n and hard-coded text" }
+    ],
+    "githubUrl": "https://github.com/Pacific-Code-Labs/ujto",
+    "liveUrl": "https://ujto.jcampos.dev",
+    "accessMode": "link",
+    "featured": false,
+    "includeInCv": false,
+    "order": 3,
+    "iconName": "globe"
+  },
+  {
+    "id": "churchill-route",
+    "title": {
+      "es": "La Ruta del Churchill — Juego web y Android",
+      "en": "La Ruta del Churchill — Web and Android game"
+    },
+    "description": {
+      "es": "Juego arcade sobre una recreación a escala real de Puntarenas generada desde OpenStreetMap, construido casi por completo con agentes de IA. Todo lo que el juego contiene es data validada por pruebas, y cada cambio pasa por suites unitarias y smoke tests antes de publicarse en web y Android (Capacitor).",
+      "en": "Arcade game on a true-scale recreation of Puntarenas generated from OpenStreetMap, built almost entirely with AI agents. Everything the game contains is test-validated data, and every change goes through unit suites and smoke tests before shipping to web and Android (Capacitor)."
+    },
+    "type": "Game",
+    "image": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
+    "technologies": ["JavaScript", "Vite", "Capacitor", "Python", "Playwright"],
+    "features": [
+      {
+        "es": "44 suites de pruebas unitarias en Python y 27 smoke tests en Node",
+        "en": "44 Python unit-test suites and 27 Node smoke tests"
+      },
+      {
+        "es": "Generadores de mundo en Python a partir de OpenStreetMap",
+        "en": "Python world generators from OpenStreetMap data"
+      }
+    ],
+    "githubUrl": "https://github.com/chepelcr/churchill-route",
+    "accessMode": "link",
+    "featured": false,
+    "includeInCv": true,
+    "order": 4,
+    "iconName": "rocket"
+  },
+  {
     "id": "beautymarket",
     "title": {
       "es": "BeautyMarket - Plataforma SaaS",
@@ -35,7 +176,7 @@
     "accessMode": "request",
     "featured": true,
     "includeInCv": true,
-    "order": 1
+    "order": 5
   },
   {
     "id": "video-transcript",
@@ -69,9 +210,9 @@
       }
     ],
     "accessMode": "request",
-    "featured": true,
-    "includeInCv": true,
-    "order": 2
+    "featured": false,
+    "includeInCv": false,
+    "order": 6
   },
   {
     "id": "linux",
@@ -106,9 +247,9 @@
     ],
     "liveUrl": "https://linux.jcampos.dev",
     "accessMode": "link",
-    "featured": true,
-    "includeInCv": true,
-    "order": 3
+    "featured": false,
+    "includeInCv": false,
+    "order": 7
   },
   {
     "id": "erp",
@@ -128,7 +269,7 @@
     "accessMode": "request",
     "featured": false,
     "includeInCv": false,
-    "order": 4,
+    "order": 8,
     "iconName": "bot"
   }
 ]

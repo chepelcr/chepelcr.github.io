@@ -13,9 +13,9 @@
   "theme.system": "System",
 
   "hero.greeting": "Hello! I'm",
-  "hero.title": "Software Engineer",
-  "hero.subtitle": "BackEnd developer",
-  "hero.description": "Software developer specialized in Backend solutions with Java, Python and AWS. Creating scalable systems that drive business growth.",
+  "hero.title": "Senior Web Software Engineer · AI-Assisted Development",
+  "hero.subtitle": "React · TypeScript · Node · AWS",
+  "hero.description": "I build and run web software end to end —SDKs, design systems and multi-tenant white-label platforms— directing AI coding agents as my primary implementation method and owning what reaches production.",
   "hero.photoAlt": "Professional Profile",
   "hero.contactMe": "Contact Me",
   "hero.downloadCV": "Download CV",

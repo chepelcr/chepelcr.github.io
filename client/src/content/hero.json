@@ -4,16 +4,16 @@
     "en": "Hello! I'm"
   },
   "title": {
-    "es": "Ingeniero de Software",
-    "en": "Software Engineer"
+    "es": "Ingeniero de Software Web Senior · Desarrollo Asistido por IA",
+    "en": "Senior Web Software Engineer · AI-Assisted Development"
   },
   "subtitle": {
-    "es": "BackEnd Developer",
-    "en": "BackEnd developer"
+    "es": "React · TypeScript · Node · AWS",
+    "en": "React · TypeScript · Node · AWS"
   },
   "description": {
-    "es": "Desarrollador de software especializado en soluciones Backend con Java, Python y AWS. Creando sistemas escalables que impulsan el crecimiento empresarial.",
-    "en": "Software developer specialized in Backend solutions with Java, Python and AWS. Creating scalable systems that drive business growth."
+    "es": "Construyo y opero software web de punta a punta —SDKs, design systems y plataformas white-label multi-tenant— dirigiendo agentes de IA como método principal de implementación y respondiendo por lo que llega a producción.",
+    "en": "I build and run web software end to end —SDKs, design systems and multi-tenant white-label platforms— directing AI coding agents as my primary implementation method and owning what reaches production."
   },
   "photo": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600",
   "ctaContactIcon": "mail",
