@@ -66,6 +66,7 @@ export function generatePDF(data: CVData, language: 'es' | 'en', t: (key: string
   const LABEL_GAP = 5.5;
   const BULLET_GAP = 1.8;
   const GROUP_GAP = 3.5;
+  const ROLE_GAP = 5;
 
   const techLabel = `${t('cv.techLabel')}:`;
   const respLabel = `${t('cv.respLabel')}:`;
@@ -155,6 +156,9 @@ export function generatePDF(data: CVData, language: 'es' | 'en', t: (key: string
         });
         L.y += 5;
       }
+
+      // Breathing room before the next role's title.
+      L.y += ROLE_GAP;
     });
   });
 
