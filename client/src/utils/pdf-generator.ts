@@ -162,6 +162,9 @@ export function generatePDF(data: CVData, language: 'es' | 'en', t: (key: string
     });
   });
 
+  // Space between consecutive sections on the closing pages.
+  const SECTION_GAP = 5;
+
   // ─── Education ───────────────────────────────────────────────────
   // Keep the section together: if the title and every entry won't fit on the
   // current page, start it on a new one instead of splitting it.
@@ -186,6 +189,7 @@ export function generatePDF(data: CVData, language: 'es' | 'en', t: (key: string
   });
 
   // ─── Continuing Education ────────────────────────────────────────
+  L.y += SECTION_GAP;
   L.addSectionTitle(t('education.trainingSubtitle'));
 
   const groups: { [key: string]: typeof data.additionalTraining } = {};
@@ -211,9 +215,11 @@ export function generatePDF(data: CVData, language: 'es' | 'en', t: (key: string
     (sum, cert) => sum + L.measureBulletHeight(cert.name),
     18 // section title height
   );
-  if (L.y + certsTotalHeight > pageHeight - bottomMargin) {
+  if (L.y + SECTION_GAP + certsTotalHeight > pageHeight - bottomMargin) {
     doc.addPage();
     L.y = 18;
+  } else {
+    L.y += SECTION_GAP;
   }
   L.addSectionTitle(t('education.certificationsSubtitle'));
   data.certifications.forEach((cert) => {
