@@ -29,7 +29,7 @@ Fuerza: ●●● directa · ●● clara pero parcial · ● adyacente
 | End-to-end + soporte en producción ("ownership does not stop at the merge") | Todos los productos están en producción y los opera él mismo. En Interfaz dio soporte post-release a 17 microservicios migrados. | ●●● |
 | Diseño de interfaces y APIs, límites de estado y servicios, versionado y compatibilidad hacia atrás | SDK `@chepelcr/tsuru-storefront-sdk` en v2.2 (releases 1.1 → 1.2 → 2.x) y design systems versionados por tag (Sóköl DS v0.5.8). Convergencia del wire a snake_case con DTOs tipados entre repositorios (TSR-265..269). | ●●● |
 | Diseñar para entornos que no controlas (host hostil, configuración desconocida del socio, cliente inesperado de la API) | Storefronts white-label que se configuran con `/config.json` (modo demo/prod, `orgId`). API pública SigV4 para invitados anónimos, límites por visitante y errores tipados 402/429. Respaldo de contenido cuando la API cae (Ujtö, Sóköl). | ●● |
-| 5+ años construyendo y operando software web | 2021–hoy: Modas Laura. 2022–2025: Interfaz. 2026–hoy: Pacific Code Labs. | ●●● |
+| 5+ años construyendo y operando software web | 2021–hoy: Modas Laura. 2022–2025: Interfaz. febrero 2026–hoy: Pacific Code Labs. | ●●● |
 | Título universitario | Bachillerato en Informática Empresarial (ver `education.json`). | ●●● |
 | React + TypeScript en navegador y servidor; React y Node | Frontends en React + TS + Vite. API de Tsuru en Express/TypeScript sobre Lambda con Drizzle. | ●●● |
 | Librerías de componentes, design systems o SDKs consumidos por otros | Tsuru storefront SDK (familia de templates white-label), Tsuru DS (GitHub Packages), Sóköl DS (3 apps) y Ujtö DS. | ●●● |
@@ -59,15 +59,13 @@ Fuerza: ●●● directa · ●● clara pero parcial · ● adyacente
 |---|---|
 | `hero.json`, `translations/{es,en}.json` (`hero.*`) | Título "Senior Web Software Engineer · AI-Assisted Development", subtítulo React · TypeScript · Node · AWS. |
 | `about.json` | Resumen orientado al desarrollo dirigido por IA, el SDK, los design systems y el ownership en producción. |
-| `experience.json` | Nueva entrada **Pacific Code Labs** (2026–hoy) primero. Interfaz reenfocada en integraciones y soporte en producción. |
-| `projects.json` | Nuevos: Tsuru, Sóköl, Ujtö y La Ruta del Churchill. Video Transcription y Linux Commands salen del CV (siguen en la web). |
+| `experience.json` | Nueva entrada **Pacific Code Labs** (febrero 2026–hoy) primero. Interfaz reenfocada en integraciones y soporte en producción. |
+| `projects.json` | Nuevos: Tsuru (evolución de BeautyMarket, que sale como entrada aparte), Sóköl, Ujtö y La Ruta del Churchill. Video Transcription y Linux Commands salen del CV (siguen en la web). |
 | `skills.json` (`pdf.groups`) | Reordenado: TypeScript/React/Node primero; IA y agentes; testing y CI. |
 | `seo.json` | Título del sitio alineado al rol. |
 
-## Por confirmar con José Pablo
+## Decisiones confirmadas
 
-- [ ] Nombre del cargo y fecha de inicio en **Pacific Code Labs** (puse "Enero 2026").
-- [ ] URL pública de Tsuru que quieras mostrar (puse `app.tsuru.jcampos.dev`) y si los
-      repositorios enlazados deben ser públicos.
-- [ ] Si quieres conservar BeautyMarket en el CV o reemplazarlo del todo por Tsuru (hoy
-      quedan los dos).
+- [x] Pacific Code Labs: inicio en **febrero 2026**.
+- [x] BeautyMarket se transformó en Tsuru: una sola entrada (Tsuru) que menciona el origen.
+- [ ] Cargo exacto en Pacific Code Labs (se usa "Fundador · Ingeniero de Software Web Senior").
