@@ -27,8 +27,8 @@ export interface PdfLayout {
     justify?: boolean
   ) => void;
   addLabelValue: (label: string, value: string, labelWidth?: number) => void;
-  addBullet: (text: string) => void;
-  measureBulletHeight: (text: string) => number;
+  addBullet: (text: string, gap?: number) => void;
+  measureBulletHeight: (text: string, gap?: number) => number;
   /** Centered "<name> — CV | Page i/n" footer stamped on every page. */
   addPageFooters: (label: string) => void;
 }
@@ -121,7 +121,7 @@ export function createPdfLayout(doc: jsPDF): PdfLayout {
     checkPageBreak(4);
   };
 
-  const addBullet = (text: string) => {
+  const addBullet = (text: string, gap = 0.8) => {
     const fontSize = 10;
     const lineHeight = fontSize * 0.5;
     doc.setFontSize(fontSize);
@@ -136,17 +136,17 @@ export function createPdfLayout(doc: jsPDF): PdfLayout {
     lines.forEach((line: string, idx: number) => {
       doc.text(line, textX, yPosition + idx * lineHeight);
     });
-    yPosition += lines.length * lineHeight + 0.8;
+    yPosition += lines.length * lineHeight + gap;
   };
 
-  const measureBulletHeight = (text: string): number => {
+  const measureBulletHeight = (text: string, gap = 0.8): number => {
     const fontSize = 10;
     const lineHeight = fontSize * 0.5;
     const indent = 5;
     doc.setFontSize(fontSize);
     doc.setFont('helvetica', 'normal');
     const lines: string[] = doc.splitTextToSize(text, contentWidth - indent - 4);
-    return lines.length * lineHeight + 0.8;
+    return lines.length * lineHeight + gap;
   };
 
   const addPageFooters = (label: string) => {
@@ -187,13 +187,13 @@ export function createPdfLayout(doc: jsPDF): PdfLayout {
  * Renders bullets from a `\n`-separated description, page-breaking one bullet early
  * when the last bullet would otherwise land alone on a fresh page (widow control).
  */
-export function addBulletsWithWidowControl(layout: PdfLayout, bullets: string[]) {
+export function addBulletsWithWidowControl(layout: PdfLayout, bullets: string[], gap = 0.8) {
   bullets.forEach((bullet, index) => {
-    const height = layout.measureBulletHeight(bullet);
+    const height = layout.measureBulletHeight(bullet, gap);
     const isSecondToLast = index === bullets.length - 2;
 
     if (isSecondToLast && bullets.length >= 2) {
-      const lastHeight = layout.measureBulletHeight(bullets[bullets.length - 1]);
+      const lastHeight = layout.measureBulletHeight(bullets[bullets.length - 1], gap);
       const limit = layout.pageHeight - layout.bottomMargin;
       if (layout.y + height + lastHeight > limit && layout.y + height <= limit) {
         layout.doc.addPage();
@@ -201,7 +201,7 @@ export function addBulletsWithWidowControl(layout: PdfLayout, bullets: string[])
       }
     }
 
-    layout.addBullet(bullet);
+    layout.addBullet(bullet, gap);
   });
 }
 

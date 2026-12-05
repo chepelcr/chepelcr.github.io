@@ -61,6 +61,12 @@ export function generatePDF(data: CVData, language: 'es' | 'en', t: (key: string
   // ─── Work Experience ─────────────────────────────────────────────
   L.addSectionTitle(t('experience.title'));
 
+  // Vertical rhythm for the experience lists (mm): label → first bullet,
+  // between bullets, and after each list.
+  const LABEL_GAP = 5.5;
+  const BULLET_GAP = 1.8;
+  const GROUP_GAP = 3.5;
+
   const techLabel = `${t('cv.techLabel')}:`;
   const respLabel = `${t('cv.respLabel')}:`;
   const achieveLabel = `${t('cv.achieveLabel')}:`;
@@ -94,10 +100,10 @@ export function generatePDF(data: CVData, language: 'es' | 'en', t: (key: string
         doc.setFont('helvetica', 'bold');
         doc.setTextColor(textColor);
         doc.text(respLabel, margin, L.y);
-        L.y += 3.5;
+        L.y += LABEL_GAP;
 
-        addBulletsWithWidowControl(L, respBullets);
-        L.y += 2;
+        addBulletsWithWidowControl(L, respBullets, BULLET_GAP);
+        L.y += GROUP_GAP;
       }
 
       // Achievements
@@ -107,10 +113,10 @@ export function generatePDF(data: CVData, language: 'es' | 'en', t: (key: string
         doc.setFont('helvetica', 'bold');
         doc.setTextColor(textColor);
         doc.text(achieveLabel, margin, L.y);
-        L.y += 3.5;
+        L.y += LABEL_GAP;
 
-        addBulletsWithWidowControl(L, achievBullets);
-        L.y += 2;
+        addBulletsWithWidowControl(L, achievBullets, BULLET_GAP);
+        L.y += GROUP_GAP;
       }
 
       // Fallback for legacy description
@@ -120,10 +126,10 @@ export function generatePDF(data: CVData, language: 'es' | 'en', t: (key: string
         doc.setFont('helvetica', 'bold');
         doc.setTextColor(textColor);
         doc.text(respLabel, margin, L.y);
-        L.y += 3.5;
+        L.y += LABEL_GAP;
 
-        addBulletsWithWidowControl(L, toBullets(role.description));
-        L.y += 2;
+        addBulletsWithWidowControl(L, toBullets(role.description), BULLET_GAP);
+        L.y += GROUP_GAP;
       }
 
       // Technologies (rendered after achievements)
@@ -153,6 +159,13 @@ export function generatePDF(data: CVData, language: 'es' | 'en', t: (key: string
   });
 
   // ─── Education ───────────────────────────────────────────────────
+  // Keep the section together: if the title and every entry won't fit on the
+  // current page, start it on a new one instead of splitting it.
+  const educationHeight = 18 + data.education.length * 11;
+  if (L.y + educationHeight > pageHeight - bottomMargin) {
+    doc.addPage();
+    L.y = 18;
+  }
   L.addSectionTitle(t('education.educationSubtitle'));
   data.education.forEach((edu) => {
     L.checkPageBreak(14);
