@@ -73,10 +73,10 @@ function FeaturedCard({ project, wide }: { project: Project; wide: boolean }) {
       </div>
 
       <div className={`flex flex-1 flex-col p-4 sm:p-5 ${wide ? "lg:p-8" : ""}`}>
-        <div className="flex flex-wrap items-center gap-2">
-          <span className="m3-chip-tonal">{project.type}</span>
+        <div className="flex items-start justify-between gap-3">
+          <h3 className={`font-bold tracking-tight ${wide ? "text-3xl" : "text-2xl"}`}>{title}</h3>
+          <span className="m3-chip-tonal mt-0.5 shrink-0">{project.type}</span>
         </div>
-        <h3 className={`mt-4 font-bold tracking-tight ${wide ? "text-3xl" : "text-2xl"}`}>{title}</h3>
         {project.tagline ? (
           <p className="mt-1 font-semibold text-primary">{pickLang(project.tagline, language)}</p>
         ) : null}

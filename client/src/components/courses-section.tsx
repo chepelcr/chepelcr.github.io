@@ -63,13 +63,13 @@ export default function CoursesSection() {
                 </div>
 
                 <div className="flex flex-col p-5 sm:p-8">
-                  <div className="flex flex-wrap items-center gap-2">
-                    <span className="m3-chip-tonal">
+                  <div className="flex flex-wrap items-start justify-between gap-3">
+                    <h3 className="text-3xl font-bold tracking-tight">{title}</h3>
+                    <span className="m3-chip-tonal mt-1 shrink-0">
                       <Signal className="h-3.5 w-3.5" />
                       {t("courses.level")}: {pickLang(course.level, language)}
                     </span>
                   </div>
-                  <h3 className="mt-4 text-3xl font-bold tracking-tight">{title}</h3>
                   <p className="mt-1 font-semibold text-primary">{pickLang(course.tagline, language)}</p>
                   <p className="mt-3 leading-relaxed text-on-surface-variant">
                     {parseRichText(pickLang(course.description, language))}
