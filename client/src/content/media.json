@@ -16,6 +16,21 @@
       "createdAt": "2026-01-01T00:00:00Z"
     },
     {
+      "id": "media-profile-web",
+      "kind": "image",
+      "source": "local",
+      "path": "/media/profile.webp",
+      "url": "",
+      "filename": "profile.webp",
+      "mime": "image/webp",
+      "size": 107962,
+      "alt": {
+        "es": "Foto de José Pablo Campos Solano",
+        "en": "Photo of José Pablo Campos Solano"
+      },
+      "createdAt": "2026-12-05T00:00:00Z"
+    },
+    {
       "id": "media-brand-tsuru",
       "kind": "image",
       "source": "local",
