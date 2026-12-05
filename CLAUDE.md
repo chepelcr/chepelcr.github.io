@@ -13,6 +13,36 @@ Full-stack application with two deployment modes:
 
 ---
 
+## Job-Application Branches — `{company}/{role}`
+
+Every tailored CV for a specific job posting lives on its **own branch named
+`{company}/{role}`**, e.g. `experian/senior-ai-web-software-engineer`.
+
+- **Naming:** both segments are lowercase kebab-case ASCII (drop accents and
+  punctuation). `company` is the hiring company, not the recruiter or the job board;
+  `role` is the posting's title as written (`Senior AI web software Engineer` →
+  `senior-ai-web-software-engineer`). If the same company has two openings with the same
+  title, add the posting id: `{company}/{role}-{postingId}`.
+- **Base:** branch from `dev` (the live site source), never from `main`.
+- **What changes:** only content — `client/src/content/*.json` and the `hero.*` keys in
+  `client/src/translations/{es,en}.json` (the PDF title reads `t("hero.title")`). Keep
+  both languages in sync. Never change code on an application branch; code fixes go to
+  `dev` first and get merged into the application branch.
+- **Truthfulness:** every claim must be backed by real work (this repo's content, or the
+  repos of Tsuru, Sóköl, Ujtö, La Ruta del Churchill, etc.). Reword and re-prioritize;
+  never invent employers, dates, metrics or skills. Anything that needs the owner's
+  confirmation is listed in the mapping doc.
+- **Mapping doc:** each branch adds `docs/applications/{company}-{role}.md` with the
+  posting summary (company, title, location, link), a requirement → evidence matrix, the
+  gaps, and the list of content files changed and why.
+- **Lifecycle:** application branches are **never merged back** into `dev`/`main`. A
+  generally useful improvement made on one (e.g. a better project description) is ported
+  to `dev` in a separate commit. Pushing an application branch does not deploy: only
+  `dev` and `main` trigger the Pages workflows. Export the PDF locally with `pnpm dev` →
+  **Download CV**.
+
+---
+
 ## Tech Stack
 
 | Layer | Technology |
