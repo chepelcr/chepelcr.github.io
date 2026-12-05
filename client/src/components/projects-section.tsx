@@ -184,14 +184,27 @@ export default function ProjectsSection() {
                   <ProjectIcon className="h-12 w-12 text-accent mx-auto mb-4" />
                   <h4 className="font-semibold mb-2">{pickLang(project.title, language)}</h4>
                   <p className="text-muted-foreground text-sm mb-4">{parseRichText(pickLang(project.description, language))}</p>
-                  <Button
-                    size="sm"
-                    className="bg-accent text-accent-foreground hover:bg-accent/90"
-                    onClick={handleRequestAccess}
-                  >
-                    <Lock className="mr-2 h-4 w-4" />
-                    {t("projects.requestAccess")}
-                  </Button>
+                  {project.accessMode === "link" && project.liveUrl ? (
+                    <Button
+                      size="sm"
+                      className="bg-accent text-accent-foreground hover:bg-accent/90"
+                      asChild
+                    >
+                      <a href={project.liveUrl} target="_blank" rel="noopener noreferrer">
+                        <ExternalLink className="mr-2 h-4 w-4" />
+                        {t("projects.accessSite")}
+                      </a>
+                    </Button>
+                  ) : (
+                    <Button
+                      size="sm"
+                      className="bg-accent text-accent-foreground hover:bg-accent/90"
+                      onClick={handleRequestAccess}
+                    >
+                      <Lock className="mr-2 h-4 w-4" />
+                      {t("projects.requestAccess")}
+                    </Button>
+                  )}
                 </CardContent>
               </Card>
               );
