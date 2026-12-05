@@ -152,33 +152,6 @@ export default function HeroSection() {
                   fetchPriority="high"
                 />
               </div>
-              {mosaic.slice(0, 3).map((project, index) => {
-                const positions = [
-                  "-left-4 top-10 sm:-left-10",
-                  "-right-3 top-[46%] sm:-right-10",
-                  "-left-2 bottom-10 sm:-left-8",
-                ];
-                return (
-                  <motion.div
-                    key={project.id}
-                    style={brandStyle(project.brandColor)}
-                    className={`brand-panel absolute ${positions[index]} flex h-14 w-28 items-center justify-center rounded-2xl px-3 shadow-[var(--elevation-2)] sm:h-16 sm:w-32`}
-                    initial={{ opacity: 0, y: 12 }}
-                    animate={{ opacity: 1, y: [0, -8, 0] }}
-                    transition={{
-                      opacity: { delay: 0.8 + index * 0.15, duration: 0.5 },
-                      y: { delay: 0.8 + index * 0.15, duration: 5 + index, repeat: Infinity, ease: "easeInOut" },
-                    }}
-                  >
-                    <BrandLogo
-                      src={project.image}
-                      darkSrc={project.logoDark}
-                      alt={pickLang(project.title, language)}
-                      className="max-h-8 w-auto max-w-full object-contain sm:max-h-9"
-                    />
-                  </motion.div>
-                );
-              })}
             </motion.div>
           ) : (
             <motion.div
