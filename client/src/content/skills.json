@@ -7,7 +7,7 @@
         { "name": "Java (Spring Boot)", "levelToken": "expert", "emoji": "☕" },
         { "name": "Python", "levelToken": "advanced", "emoji": "🐍" },
         { "name": "PHP", "levelToken": "intermediate", "emoji": "🔧" },
-        { "name": "JavaScript & HTML", "levelToken": "intermediate", "emoji": "🌐" }
+        { "name": "TypeScript & React", "levelToken": "advanced", "emoji": "🌐" }
       ]
     },
     {
@@ -49,12 +49,12 @@
   ],
   "pdf": {
     "groups": [
-      { "labelKey": "cv.skills.programming", "items": ["Python", "Java", "JavaScript", "TypeScript", "PHP"] },
-      { "labelKey": "cv.skills.frameworks", "items": ["Spring Boot", "FastAPI", "Flask", "React", "Node.js"] },
-      { "labelKey": "cv.skills.cloud", "items": ["AWS Lambda", "CloudFormation", "SAM", "Docker", "API Gateway", "S3", "SQS", "EventBridge"] },
-      { "labelKey": "cv.skills.databases", "items": ["PostgreSQL", "MySQL", "Redis", "Oracle"] },
-      { "labelKey": "cv.skills.tools", "items": ["Git", "CI/CD", "CodePipeline", "Linux", "Postman"] },
-      { "labelKey": "cv.skills.ai", "items": ["Azure AI Foundry", "Amazon Q", "Claude Code", "pandas"] }
+      { "labelKey": "cv.skills.programming", "items": ["Python", "TypeScript", "JavaScript", "Java", "PHP"] },
+      { "labelKey": "cv.skills.frameworks", "items": ["React", "Node.js", "Express", "FastAPI", "Spring Boot", "Vite", "Tailwind CSS"] },
+      { "labelKey": "cv.skills.cloud", "items": ["AWS Lambda", "API Gateway", "Cognito", "CloudFormation", "SAM", "S3", "SQS", "EventBridge", "Docker"] },
+      { "labelKey": "cv.skills.databases", "items": ["PostgreSQL", "Drizzle ORM", "MySQL", "Redis", "Oracle"] },
+      { "labelKey": "cv.skills.tools", "items": ["Git", "GitHub Actions", "CI/CD", "CodePipeline", "Vitest", "Playwright", "Linux"] },
+      { "labelKey": "cv.skills.ai", "items": ["Claude Code", "AI coding agents", "MCP", "Azure AI Foundry", "Amazon Q", "pandas"] }
     ]
   }
 }

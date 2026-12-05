@@ -1,48 +1,286 @@
 [
   {
-    "id": "beautymarket",
-    "title": {
-      "es": "BeautyMarket - Plataforma SaaS",
-      "en": "BeautyMarket - SaaS Platform"
-    },
+    "id": "tsuru",
+    "title": { "es": "Tsuru — Plataforma white-label multi-tenant", "en": "Tsuru — Multi-tenant white-label platform" },
     "description": {
-      "es": "Plataforma SaaS multi-tenant para gestión de productos de belleza con arquitectura serverless completa en AWS. Incluye autenticación con Cognito, gestión de contenido CMS, dashboard administrativo y soporte multi-idioma.",
-      "en": "Multi-tenant SaaS platform for beauty product management with complete serverless architecture on AWS. Includes Cognito authentication, CMS content management, administrative dashboard and multi-language support."
+      "es": "Evolución de BeautyMarket: POS, facturación electrónica y storefronts con la marca de cada organización. Cada tienda corre bajo el dominio, logo, tema y datos de contacto del cliente, servida por un SDK TypeScript versionado y una API Express/TypeScript en Lambda con RBAC por organización.",
+      "en": "Evolved from BeautyMarket: POS, e-invoicing and storefronts carrying each organization's brand. Every store runs under the customer's domain, logo, theme and contact data, served by a versioned TypeScript SDK and an Express/TypeScript API on Lambda with per-organization RBAC."
     },
     "type": "SaaS Platform",
-    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
-    "technologies": ["React", "TypeScript", "Node.js", "AWS Lambda", "PostgreSQL", "Cognito", "CloudFormation"],
+    "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "AWS Lambda",
+      "Cognito",
+      "SigV4",
+      "PostgreSQL",
+      "Drizzle ORM",
+      "GitHub Actions"
+    ],
     "features": [
       {
-        "es": "Arquitectura multi-tenant con aislamiento completo",
-        "en": "Multi-tenant architecture with complete isolation"
+        "es": "SDK TypeScript publicado (v2.2) consumido por los storefronts white-label",
+        "en": "Published TypeScript SDK (v2.2) consumed by the white-label storefronts"
       },
       {
-        "es": "Infraestructura serverless escalable en AWS",
-        "en": "Scalable serverless infrastructure on AWS"
+        "es": "Resolución de organización por subdominio y marca por cliente",
+        "en": "Subdomain-to-organization resolution and per-customer branding"
       },
       {
-        "es": "Sistema CMS integrado para gestión de contenido",
-        "en": "Integrated CMS system for content management"
+        "es": "Design system con tokens y componentes React publicado en GitHub Packages",
+        "en": "Design system with tokens and React components published to GitHub Packages"
       },
       {
-        "es": "CI/CD automatizado con CodePipeline",
-        "en": "Automated CI/CD with CodePipeline"
+        "es": "API pública firmada con SigV4 para visitantes anónimos",
+        "en": "SigV4-signed public API for anonymous visitors"
       }
     ],
-    "githubUrl": "https://github.com/chepelcr/BeautyMarket",
-    "liveUrl": "https://jmarkets.jcampos.dev",
+    "githubUrl": "https://github.com/chepelcr/tsuru-storefront-sdk",
+    "liveUrl": "https://app.tsuru.jcampos.dev",
+    "accessMode": "link",
+    "featured": true,
+    "includeInCv": true,
+    "order": 1,
+    "iconName": "briefcase"
+  },
+  {
+    "id": "sokol",
+    "title": { "es": "Sóköl — Asistente de normativa NFPA con IA", "en": "Sóköl — AI NFPA fire-code assistant" },
+    "description": {
+      "es": "Producto en producción para ingenieros de protección contra incendios: un filtro determinista de reglas NFPA combinado con un agente de IA (Azure AI Foundry). Landing, app y consola separadas que comparten un design system versionado.",
+      "en": "Production product for fire-protection engineers: a deterministic NFPA rule filter combined with an AI agent (Azure AI Foundry). Separate landing, app and admin console sharing a versioned design system."
+    },
+    "type": "AI Product",
+    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
+    "technologies": ["React", "TypeScript", "Vite", "Tailwind CSS", "Vitest", "Azure AI Foundry", "FastAPI", "Cognito"],
+    "features": [
+      {
+        "es": "Demo pública de IA con límite de evaluaciones por visitante",
+        "en": "Public AI demo with per-visitor evaluation limits"
+      },
+      {
+        "es": "Errores tipados para cuotas (402/429) y respuestas del agente normalizadas",
+        "en": "Typed quota errors (402/429) and normalized agent responses"
+      },
+      {
+        "es": "Design system por tag de Git (v0.5) consumido por tres aplicaciones",
+        "en": "Git-tagged design system (v0.5) consumed by three applications"
+      },
+      {
+        "es": "Build que falla si el bundle público lleva configuración sensible",
+        "en": "Build fails if the public bundle carries sensitive config"
+      }
+    ],
+    "githubUrl": "https://github.com/Pacific-Code-Labs/sokol-app",
+    "liveUrl": "https://sokol.jcampos.dev",
+    "accessMode": "link",
+    "featured": true,
+    "includeInCv": true,
+    "order": 2,
+    "iconName": "bot"
+  },
+  {
+    "id": "ditso",
+    "title": { "es": "Ditsö — Plataforma para talleres automotrices", "en": "Ditsö — Auto repair shop platform" },
+    "description": {
+      "es": "Órdenes de trabajo para el taller, seguimiento para los dueños del vehículo y un historial técnico que acompaña al carro aunque cambie de taller o de dueño. Ecosistema de 10 repositorios diseñado con contratos OpenAPI primero: tres apps, landing, design system y cuatro APIs FastAPI, cada una con su propio pool de Cognito. En desarrollo.",
+      "en": "Work orders for the shop, tracking for vehicle owners and a technical history that follows the car across shops and owners. A 10-repository ecosystem designed contract-first with OpenAPI: three apps, a landing, a design system and four FastAPI APIs, each with its own Cognito pool. In development."
+    },
+    "type": "SaaS Platform",
+    "image": "https://images.unsplash.com/photo-1487754180451-c456f719a1fc?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
+    "technologies": ["React", "TypeScript", "FastAPI", "OpenAPI", "Cognito", "AWS Lambda", "Vitest", "axe"],
+    "features": [
+      {
+        "es": "Contratos OpenAPI por API como fuente de verdad",
+        "en": "Per-API OpenAPI contracts as the source of truth"
+      },
+      {
+        "es": "Cuatro pools de Cognito aislados (público, taller, cliente, soporte)",
+        "en": "Four isolated Cognito pools (public, shop, customer, support)"
+      },
+      {
+        "es": "Design system versionado con pruebas de accesibilidad (axe)",
+        "en": "Versioned design system with accessibility tests (axe)"
+      },
+      { "es": "Integración de facturación con Tsuru", "en": "Invoicing integration with Tsuru" }
+    ],
     "accessMode": "request",
     "featured": true,
     "includeInCv": true,
-    "order": 1
+    "order": 3,
+    "iconName": "settings"
+  },
+  {
+    "id": "pacific-code-labs",
+    "title": {
+      "es": "Pacific Code Labs — Sitio y consola de administración",
+      "en": "Pacific Code Labs — Site and admin console"
+    },
+    "description": {
+      "es": "Landing pública bilingüe y consola privada por invitación que administra contenido, clientes, proyectos, pagos y el roadmap de cada producto (también expuesto por MCP a los agentes de IA). Backend FastAPI en Lambda con guardados por versión optimista y escrituras condicionales en S3.",
+      "en": "Bilingual public landing and an invitation-only admin console that manages content, clients, projects, payments and each product's roadmap (also exposed over MCP to AI agents). FastAPI backend on Lambda with optimistic-version saves and S3 conditional writes."
+    },
+    "type": "Web Platform",
+    "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
+    "technologies": ["React", "TypeScript", "FastAPI", "AWS Lambda", "S3", "CloudFront", "Cognito", "MCP"],
+    "features": [
+      {
+        "es": "Roadmaps de producto consultables por agentes vía MCP",
+        "en": "Product roadmaps that AI agents query over MCP"
+      },
+      { "es": "Montos USD/CRC en unidades menores enteras", "en": "USD/CRC amounts in integer minor units" },
+      { "es": "Publicación explícita con control de versiones", "en": "Explicit, versioned publishing" }
+    ],
+    "githubUrl": "https://github.com/Pacific-Code-Labs/pacific-code-labs",
+    "liveUrl": "https://pacific-code-labs.jcampos.dev",
+    "accessMode": "link",
+    "featured": false,
+    "includeInCv": false,
+    "order": 4,
+    "iconName": "briefcase"
+  },
+  {
+    "id": "ujto",
+    "title": {
+      "es": "Ujtö — Producto con landing, app y escritorio",
+      "en": "Ujtö — Product with landing, app and desktop"
+    },
+    "description": {
+      "es": "Producto bilingüe con landing estática prerenderizada para SEO, app web, aplicación de escritorio y design system propio. El contenido publicado se carga desde una API pública con un respaldo empaquetado si la API falla.",
+      "en": "Bilingual product with an SEO-prerendered static landing, web app, desktop app and its own design system. Published content loads from a public API with a bundled fallback when the API is down."
+    },
+    "type": "Web Product",
+    "image": "https://images.unsplash.com/photo-1546410531-bb4caa6b424d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
+    "technologies": ["React", "TypeScript", "Vite", "pnpm", "GitHub Actions"],
+    "features": [
+      {
+        "es": "Respaldo de contenido cuando la API no está disponible",
+        "en": "Content fallback when the API is unavailable"
+      },
+      { "es": "Chequeos de CI de i18n y texto sin hardcodear", "en": "CI checks for i18n and hard-coded text" }
+    ],
+    "githubUrl": "https://github.com/Pacific-Code-Labs/ujto",
+    "liveUrl": "https://ujto.jcampos.dev",
+    "accessMode": "link",
+    "featured": false,
+    "includeInCv": false,
+    "order": 5,
+    "iconName": "globe"
+  },
+  {
+    "id": "churchill-route",
+    "title": {
+      "es": "La Ruta del Churchill — Juego web y Android",
+      "en": "La Ruta del Churchill — Web and Android game"
+    },
+    "description": {
+      "es": "Juego arcade sobre una recreación a escala real de Puntarenas generada desde OpenStreetMap, construido casi por completo con agentes de IA. Todo lo que el juego contiene es data validada por pruebas, y cada cambio pasa por suites unitarias y smoke tests antes de publicarse en web y Android (Capacitor).",
+      "en": "Arcade game on a true-scale recreation of Puntarenas generated from OpenStreetMap, built almost entirely with AI agents. Everything the game contains is test-validated data, and every change goes through unit suites and smoke tests before shipping to web and Android (Capacitor)."
+    },
+    "type": "Game",
+    "image": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
+    "technologies": ["JavaScript", "Vite", "Capacitor", "Python", "Playwright"],
+    "features": [
+      {
+        "es": "44 suites de pruebas unitarias en Python y 27 smoke tests en Node",
+        "en": "44 Python unit-test suites and 27 Node smoke tests"
+      },
+      {
+        "es": "Generadores de mundo en Python a partir de OpenStreetMap",
+        "en": "Python world generators from OpenStreetMap data"
+      }
+    ],
+    "githubUrl": "https://github.com/chepelcr/churchill-route",
+    "accessMode": "link",
+    "featured": true,
+    "includeInCv": true,
+    "order": 6,
+    "iconName": "rocket"
+  },
+  {
+    "id": "client-sites",
+    "title": { "es": "Sitios web para clientes (landing DXP)", "en": "Client websites (landing DXP)" },
+    "description": {
+      "es": "Sitios estáticos y bilingües donde todo el contenido es editable desde un CMS local que se elimina del build de producción: Modas Laura (empresa familiar desde 1974), V-E (construcción y bienes raíces), Cuerpo de Banderas del Liceo de Costa Rica y un prototipo para Puntarenas FC.",
+      "en": "Static, bilingual sites where all content is editable from a local CMS that is stripped from the production build: Modas Laura (a family business since 1974), V-E (construction and real estate), the Liceo de Costa Rica Flag Corps and a prototype for Puntarenas FC."
+    },
+    "type": "Web Sites",
+    "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
+    "technologies": ["React", "TypeScript", "Vite", "Tailwind CSS", "GitHub Pages"],
+    "features": [
+      { "es": "Modas Laura: modas-laura.jcampos.dev", "en": "Modas Laura: modas-laura.jcampos.dev" },
+      { "es": "Cuerpo de Banderas: banderas.jcampos.dev", "en": "Flag Corps: banderas.jcampos.dev" },
+      { "es": "Puntarenas FC: pfc.jcampos.dev", "en": "Puntarenas FC: pfc.jcampos.dev" },
+      { "es": "Prerender de SEO y navegación por idioma", "en": "SEO prerendering and per-language routing" }
+    ],
+    "liveUrl": "https://modas-laura.jcampos.dev",
+    "accessMode": "link",
+    "featured": false,
+    "includeInCv": false,
+    "order": 7,
+    "iconName": "globe"
+  },
+  {
+    "id": "linux",
+    "title": { "es": "Sitio Web de Comandos Linux", "en": "Linux Commands Website" },
+    "description": {
+      "es": "Curso interactivo de comandos Linux migrado a React 19 + TypeScript: lecciones y traducciones en JSON, progreso local para invitados y cuentas con Cognito, en español e inglés, modo claro/oscuro y controles accesibles por teclado.",
+      "en": "Interactive Linux commands course migrated to React 19 + TypeScript: lessons and translations in JSON, local progress for guests and Cognito accounts, in Spanish and English, light/dark mode and keyboard-accessible controls."
+    },
+    "type": "Educational Platform",
+    "image": "https://images.unsplash.com/photo-1629654297299-c8506221ca97?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
+    "technologies": ["React 19", "TypeScript", "Vite", "Cognito", "Vitest"],
+    "features": [
+      { "es": "Interface interactiva y responsive", "en": "Interactive and responsive interface" },
+      { "es": "Ejemplos de comandos categorizados", "en": "Categorized command examples" },
+      { "es": "Guías de seguridad informática", "en": "Information security guides" },
+      { "es": "Herramientas de administración", "en": "Administration tools" }
+    ],
+    "liveUrl": "https://linux.jcampos.dev",
+    "accessMode": "link",
+    "featured": false,
+    "includeInCv": true,
+    "order": 8
+  },
+  {
+    "id": "custom-systems",
+    "title": { "es": "Sistemas a medida: rifas e inventario", "en": "Custom systems: raffles and inventory" },
+    "description": {
+      "es": "Aplicaciones de gestión para pequeños negocios: administración de rifas con API Express definida por OpenAPI (clientes React Query y esquemas Zod generados con Orval) y exportación a PDF/PNG con Puppeteer; y Camisas del Puerto, inventario y ventas por lotes, maletas y tallas.",
+      "en": "Management apps for small businesses: raffle administration with an OpenAPI-defined Express API (React Query clients and Zod schemas generated with Orval) and PDF/PNG export with Puppeteer; and Camisas del Puerto, inventory and sales by batch, bin and size."
+    },
+    "type": "Business Apps",
+    "image": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Express",
+      "OpenAPI",
+      "Orval",
+      "Zod",
+      "Drizzle ORM",
+      "PostgreSQL",
+      "Puppeteer"
+    ],
+    "features": [
+      {
+        "es": "Clientes y validación generados desde el contrato OpenAPI",
+        "en": "Clients and validation generated from the OpenAPI contract"
+      },
+      { "es": "Exportación de boletas a PDF y PNG", "en": "Ticket export to PDF and PNG" }
+    ],
+    "accessMode": "request",
+    "featured": false,
+    "includeInCv": false,
+    "order": 9,
+    "iconName": "settings"
   },
   {
     "id": "video-transcript",
-    "title": {
-      "es": "Transcripción de Video con IA",
-      "en": "AI Video Transcription"
-    },
+    "title": { "es": "Transcripción de Video con IA", "en": "AI Video Transcription" },
     "description": {
       "es": "Herramienta inteligente que extrae automáticamente el texto y subtítulos de videos utilizando servicios de inteligencia artificial avanzados. Soporta múltiples formatos de video y proporciona transcripciones precisas en tiempo real.",
       "en": "Intelligent tool that automatically extracts text and subtitles from videos using advanced artificial intelligence services. Supports multiple video formats and provides accurate real-time transcriptions."
@@ -51,71 +289,19 @@
     "image": "https://images.unsplash.com/photo-1478737270239-2f02b77fc618?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
     "technologies": ["React", "TypeScript", "AI Services", "Web APIs", "Tailwind CSS"],
     "features": [
-      {
-        "es": "Transcripción automática con IA",
-        "en": "Automatic AI transcription"
-      },
-      {
-        "es": "Soporte para múltiples formatos",
-        "en": "Multiple format support"
-      },
-      {
-        "es": "Interface multiidioma",
-        "en": "Multilingual interface"
-      },
-      {
-        "es": "Exportación de subtítulos",
-        "en": "Subtitle export"
-      }
+      { "es": "Transcripción automática con IA", "en": "Automatic AI transcription" },
+      { "es": "Soporte para múltiples formatos", "en": "Multiple format support" },
+      { "es": "Interface multiidioma", "en": "Multilingual interface" },
+      { "es": "Exportación de subtítulos", "en": "Subtitle export" }
     ],
     "accessMode": "request",
-    "featured": true,
-    "includeInCv": true,
-    "order": 2
-  },
-  {
-    "id": "linux",
-    "title": {
-      "es": "Sitio Web de Comandos Linux",
-      "en": "Linux Commands Website"
-    },
-    "description": {
-      "es": "Plataforma educativa interactiva para aprender comandos básicos de Linux. Incluye conceptos fundamentales, ejemplos prácticos, herramientas de administración y utilidades para desarrolladores y administradores de sistemas.",
-      "en": "Interactive educational platform for learning basic Linux commands. Includes fundamental concepts, practical examples, administration tools and utilities for developers and system administrators."
-    },
-    "type": "Educational Platform",
-    "image": "https://images.unsplash.com/photo-1629654297299-c8506221ca97?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
-    "technologies": ["HTML", "CSS", "JavaScript", "Responsive Design"],
-    "features": [
-      {
-        "es": "Interface interactiva y responsive",
-        "en": "Interactive and responsive interface"
-      },
-      {
-        "es": "Ejemplos de comandos categorizados",
-        "en": "Categorized command examples"
-      },
-      {
-        "es": "Guías de seguridad informática",
-        "en": "Information security guides"
-      },
-      {
-        "es": "Herramientas de administración",
-        "en": "Administration tools"
-      }
-    ],
-    "liveUrl": "https://linux.jcampos.dev",
-    "accessMode": "link",
-    "featured": true,
-    "includeInCv": true,
-    "order": 3
+    "featured": false,
+    "includeInCv": false,
+    "order": 10
   },
   {
     "id": "erp",
-    "title": {
-      "es": "Sistema ERP para Facturación Electrónica",
-      "en": "ERP System for Electronic Invoicing"
-    },
+    "title": { "es": "Sistema ERP para Facturación Electrónica", "en": "ERP System for Electronic Invoicing" },
     "description": {
       "es": "Sistema integral de gestión empresarial desarrollado con arquitectura de microservicios. Incluye facturación electrónica integrada con IVOIS, gestión de inventario y reportes básicos.",
       "en": "Comprehensive business management system developed with microservices architecture. Includes electronic invoicing integrated with IVOIS, inventory management and basic reporting."
@@ -128,7 +314,7 @@
     "accessMode": "request",
     "featured": false,
     "includeInCv": false,
-    "order": 4,
+    "order": 11,
     "iconName": "bot"
   }
 ]

@@ -1,5 +1,49 @@
 [
   {
+    "id": "pacific-code-labs",
+    "company": { "es": "Pacific Code Labs", "en": "Pacific Code Labs" },
+    "iconName": "bot",
+    "current": true,
+    "roles": [
+      {
+        "title": { "es": "Fundador e Ingeniero de Software", "en": "Founder & Software Engineer" },
+        "period": { "es": "Febrero 2026 - Actual", "en": "February 2026 - Current" },
+        "responsibilities": {
+          "es": "Desarrollo de punta a punta y soporte en producción de un portafolio de productos (Tsuru, Sóköl, Ditsö, Ujtö, La Ruta del Churchill) y de sitios para clientes, usando agentes de IA (Claude Code) como método principal de implementación.\nDescomposición de funcionalidades en tareas que un agente puede construir de forma confiable, con specs, reglas por repositorio (CLAUDE.md / AGENTS.md) y un roadmap con evidencia por tarea gestionado vía MCP.\nArquitectura de ecosistemas multi-repo: frontends, backends FastAPI/Express en Lambda, pools de Cognito por aplicación y contratos OpenAPI como fuente de verdad.\nPipelines de CI/CD en GitHub Actions (OIDC hacia AWS SSM, GitHub Pages, publicación de paquetes) con verificaciones automáticas de i18n, texto sin hardcodear, tipos y contenido del bundle.",
+          "en": "End-to-end development and production support of a product portfolio (Tsuru, Sóköl, Ditsö, Ujtö, La Ruta del Churchill) and client sites, using AI coding agents (Claude Code) as the primary implementation method.\nDecomposed features into tasks an agent can build reliably, with specs, per-repository rules (CLAUDE.md / AGENTS.md) and an evidence-backed roadmap managed through MCP.\nMulti-repo ecosystem architecture: frontends, FastAPI/Express backends on Lambda, one Cognito pool per application and OpenAPI contracts as the source of truth.\nCI/CD on GitHub Actions (OIDC to AWS SSM, GitHub Pages, package publishing) with automated i18n, hard-coded-text, type and bundle-content checks."
+        },
+        "achievements": {
+          "es": "Publiqué un SDK TypeScript (@chepelcr/tsuru-storefront-sdk, v2.2) que concentra el contrato de API, la firma SigV4 de invitados y la lógica demo/producción para una familia de storefronts white-label: una corrección pasa a ser un cambio de versión, no un barrido por cada repositorio.\nMantengo design systems versionados (tokens, componentes React accesibles, preset de Tailwind, runtime de i18n) que consumen tres aplicaciones por tag de Git o GitHub Packages, con releases semánticos.\nSeguridad práctica: Cognito (user pool + identity pool de invitados), RBAC jerárquico desplegado de modo log a enforce, verificación de que el bundle público no lleve configuración sensible, renderizado de rich text a nodos React (sin HTML) para evitar XSS y límites de uso por visitante en la demo pública de IA.\nCobertura de pruebas generada con IA y revisada a mano: Vitest + Testing Library, 44 suites de pruebas unitarias en Python y 27 smoke tests en Node en La Ruta del Churchill.",
+          "en": "Published a TypeScript SDK (@chepelcr/tsuru-storefront-sdk, v2.2) that owns the API contract, guest SigV4 signing and demo-vs-live logic for a family of white-label storefronts: a fix is a version bump, not a sweep across every repository.\nMaintain versioned design systems (tokens, accessible React components, Tailwind preset, i18n runtime) consumed by three applications through Git tags or GitHub Packages, with semantic releases.\nPractical security: Cognito (user pool + guest identity pool), hierarchical RBAC rolled out from log to enforce mode, checks that the public bundle carries no sensitive config, rich text rendered to React nodes (no HTML) to prevent XSS, and per-visitor limits on the public AI demo.\nAI-generated, hand-reviewed test coverage: Vitest + Testing Library, 44 Python unit-test suites and 27 Node smoke tests in La Ruta del Churchill."
+        },
+        "hideFromPdf": false
+      }
+    ],
+    "skills": [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "Vite",
+      "Tailwind CSS",
+      "Claude Code",
+      "MCP",
+      "AI agents",
+      "Python",
+      "FastAPI",
+      "AWS Lambda",
+      "API Gateway",
+      "Cognito",
+      "SigV4",
+      "Drizzle ORM",
+      "PostgreSQL",
+      "Vitest",
+      "GitHub Actions",
+      "Design Systems",
+      "SDKs"
+    ]
+  },
+  {
     "id": "interfaz",
     "company": { "es": "Interfaz", "en": "Interfaz" },
     "iconName": "code",
