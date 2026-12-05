@@ -107,11 +107,12 @@
       },
       { "es": "Integración de facturación con Tsuru", "en": "Invoicing integration with Tsuru" }
     ],
-    "accessMode": "request",
+    "accessMode": "link",
     "featured": true,
     "includeInCv": true,
     "order": 3,
-    "iconName": "settings"
+    "iconName": "settings",
+    "liveUrl": "https://ditso.jcampos.dev"
   },
   {
     "id": "pacific-code-labs",
@@ -246,13 +247,13 @@
     "order": 8
   },
   {
-    "id": "custom-systems",
-    "title": { "es": "Sistemas a medida: rifas e inventario", "en": "Custom systems: raffles and inventory" },
+    "id": "raffles",
+    "title": { "es": "Sistema de gestión de rifas", "en": "Raffle management system" },
     "description": {
-      "es": "Aplicaciones de gestión para pequeños negocios: administración de rifas con API Express definida por OpenAPI (clientes React Query y esquemas Zod generados con Orval) y exportación a PDF/PNG con Puppeteer; y Camisas del Puerto, inventario y ventas por lotes, maletas y tallas.",
-      "en": "Management apps for small businesses: raffle administration with an OpenAPI-defined Express API (React Query clients and Zod schemas generated with Orval) and PDF/PNG export with Puppeteer; and Camisas del Puerto, inventory and sales by batch, bin and size."
+      "es": "Aplicación para administrar rifas de pequeños negocios: API Express definida por OpenAPI, con clientes React Query y esquemas Zod generados con Orval, y exportación de boletas a PDF/PNG con Puppeteer.",
+      "en": "App to run raffles for small businesses: an OpenAPI-defined Express API, with React Query clients and Zod schemas generated with Orval, and ticket export to PDF/PNG with Puppeteer."
     },
-    "type": "Business Apps",
+    "type": "Business App",
     "image": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
     "technologies": [
       "React",
