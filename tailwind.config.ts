@@ -41,6 +41,36 @@ export default {
           DEFAULT: "var(--destructive)",
           foreground: "var(--destructive-foreground)",
         },
+        // Material 3 roles (see client/src/index.css)
+        surface: {
+          DEFAULT: "var(--surface)",
+          lowest: "var(--surface-container-lowest)",
+          low: "var(--surface-container-low)",
+          container: "var(--surface-container)",
+          high: "var(--surface-container-high)",
+          highest: "var(--surface-container-highest)",
+        },
+        "on-surface": {
+          DEFAULT: "var(--on-surface)",
+          variant: "var(--on-surface-variant)",
+        },
+        outline: {
+          DEFAULT: "var(--outline)",
+          variant: "var(--outline-variant)",
+        },
+        "primary-container": {
+          DEFAULT: "var(--primary-container)",
+          foreground: "var(--on-primary-container)",
+        },
+        "secondary-container": {
+          DEFAULT: "var(--secondary-container)",
+          foreground: "var(--on-secondary-container)",
+        },
+        tertiary: {
+          DEFAULT: "var(--tertiary)",
+          container: "var(--tertiary-container)",
+          "on-container": "var(--on-tertiary-container)",
+        },
         border: "var(--border)",
         input: "var(--input)",
         ring: "var(--ring)",

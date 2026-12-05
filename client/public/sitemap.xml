@@ -30,6 +30,14 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jcampos.dev/es/projects"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://jcampos.dev/en/projects"/>
   </url>
+  <url>
+    <loc>https://jcampos.dev/es/courses</loc>
+    <lastmod>2026-06-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jcampos.dev/es/courses"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jcampos.dev/en/courses"/>
+  </url>
 
   <!-- English Pages -->
   <url>
@@ -48,6 +56,14 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://jcampos.dev/es/projects"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://jcampos.dev/en/projects"/>
+  </url>
+  <url>
+    <loc>https://jcampos.dev/en/courses</loc>
+    <lastmod>2026-06-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jcampos.dev/es/courses"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jcampos.dev/en/courses"/>
   </url>
 
 </urlset>

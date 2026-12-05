@@ -1,20 +1,20 @@
 {
   "generatedAt": "",
   "counts": {
-    "nodes": 161,
-    "edges": 434,
+    "nodes": 167,
+    "edges": 448,
     "byGroup": {
       "App.tsx": 1,
       "admin": 1,
-      "components": 92,
-      "content": 20,
+      "components": 95,
+      "content": 21,
       "contexts": 1,
       "hooks": 3,
       "lib": 14,
       "main.tsx": 1,
       "pages": 2,
-      "repositories": 17,
-      "services": 6,
+      "repositories": 18,
+      "services": 7,
       "utils": 3
     }
   },
@@ -144,6 +144,13 @@
       "type": "tsx",
       "group": "components",
       "path": "client/src/components/admin/pages/ContentVersionsPage.tsx"
+    },
+    {
+      "id": "components/admin/pages/CoursesPage.tsx",
+      "label": "CoursesPage",
+      "type": "tsx",
+      "group": "components",
+      "path": "client/src/components/admin/pages/CoursesPage.tsx"
     },
     {
       "id": "components/admin/pages/DashboardPage.tsx",
@@ -279,6 +286,13 @@
       "path": "client/src/components/contact-section.tsx"
     },
     {
+      "id": "components/courses-section.tsx",
+      "label": "courses-section",
+      "type": "tsx",
+      "group": "components",
+      "path": "client/src/components/courses-section.tsx"
+    },
+    {
       "id": "components/education-section.tsx",
       "label": "education-section",
       "type": "tsx",
@@ -326,6 +340,13 @@
       "type": "tsx",
       "group": "components",
       "path": "client/src/components/projects-section.tsx"
+    },
+    {
+      "id": "components/site/primitives.tsx",
+      "label": "primitives",
+      "type": "tsx",
+      "group": "components",
+      "path": "client/src/components/site/primitives.tsx"
     },
     {
       "id": "components/skills-section.tsx",
@@ -706,6 +727,13 @@
       "path": "client/src/content/contact.json"
     },
     {
+      "id": "content/courses.json",
+      "label": "courses",
+      "type": "json",
+      "group": "content",
+      "path": "client/src/content/courses.json"
+    },
+    {
       "id": "content/education.json",
       "label": "education",
       "type": "json",
@@ -979,6 +1007,13 @@
       "path": "client/src/repositories/contact.repository.ts"
     },
     {
+      "id": "repositories/courses.repository.ts",
+      "label": "courses.repository",
+      "type": "ts",
+      "group": "repositories",
+      "path": "client/src/repositories/courses.repository.ts"
+    },
+    {
       "id": "repositories/education.repository.ts",
       "label": "education.repository",
       "type": "ts",
@@ -1068,6 +1103,13 @@
       "type": "ts",
       "group": "repositories",
       "path": "client/src/repositories/training.repository.ts"
+    },
+    {
+      "id": "services/courses.service.ts",
+      "label": "courses.service",
+      "type": "ts",
+      "group": "services",
+      "path": "client/src/services/courses.service.ts"
     },
     {
       "id": "services/cv.service.ts",
@@ -1200,7 +1242,7 @@
     },
     {
       "from": "components/about-section.tsx",
-      "to": "components/ui/card.tsx",
+      "to": "components/site/primitives.tsx",
       "kind": "imports"
     },
     {
@@ -1281,6 +1323,11 @@
     {
       "from": "components/admin/AdminRouter.tsx",
       "to": "components/admin/pages/ContentVersionsPage.tsx",
+      "kind": "imports"
+    },
+    {
+      "from": "components/admin/AdminRouter.tsx",
+      "to": "components/admin/pages/CoursesPage.tsx",
       "kind": "imports"
     },
     {
@@ -1631,6 +1678,46 @@
     {
       "from": "components/admin/pages/ContentVersionsPage.tsx",
       "to": "translations/es.json",
+      "kind": "imports"
+    },
+    {
+      "from": "components/admin/pages/CoursesPage.tsx",
+      "to": "components/admin/AdminUI.tsx",
+      "kind": "imports"
+    },
+    {
+      "from": "components/admin/pages/CoursesPage.tsx",
+      "to": "components/admin/MediaPicker.tsx",
+      "kind": "imports"
+    },
+    {
+      "from": "components/admin/pages/CoursesPage.tsx",
+      "to": "components/admin/Modal.tsx",
+      "kind": "imports"
+    },
+    {
+      "from": "components/admin/pages/CoursesPage.tsx",
+      "to": "components/admin/PageHeader.tsx",
+      "kind": "imports"
+    },
+    {
+      "from": "components/admin/pages/CoursesPage.tsx",
+      "to": "contexts/language-context.tsx",
+      "kind": "imports"
+    },
+    {
+      "from": "components/admin/pages/CoursesPage.tsx",
+      "to": "lib/admin-store.ts",
+      "kind": "imports"
+    },
+    {
+      "from": "components/admin/pages/CoursesPage.tsx",
+      "to": "lib/rich-text.tsx",
+      "kind": "imports"
+    },
+    {
+      "from": "components/admin/pages/CoursesPage.tsx",
+      "to": "repositories/courses.repository.ts",
       "kind": "imports"
     },
     {
@@ -2180,37 +2267,12 @@
     },
     {
       "from": "components/contact-section.tsx",
-      "to": "components/ui/badge.tsx",
-      "kind": "imports"
-    },
-    {
-      "from": "components/contact-section.tsx",
-      "to": "components/ui/button.tsx",
-      "kind": "imports"
-    },
-    {
-      "from": "components/contact-section.tsx",
-      "to": "components/ui/card.tsx",
-      "kind": "imports"
-    },
-    {
-      "from": "components/contact-section.tsx",
-      "to": "components/ui/input.tsx",
-      "kind": "imports"
-    },
-    {
-      "from": "components/contact-section.tsx",
-      "to": "components/ui/label.tsx",
+      "to": "components/site/primitives.tsx",
       "kind": "imports"
     },
     {
       "from": "components/contact-section.tsx",
       "to": "components/ui/select.tsx",
-      "kind": "imports"
-    },
-    {
-      "from": "components/contact-section.tsx",
-      "to": "components/ui/textarea.tsx",
       "kind": "imports"
     },
     {
@@ -2249,13 +2311,38 @@
       "kind": "imports"
     },
     {
-      "from": "components/education-section.tsx",
-      "to": "components/ui/badge.tsx",
+      "from": "components/courses-section.tsx",
+      "to": "components/site/primitives.tsx",
+      "kind": "imports"
+    },
+    {
+      "from": "components/courses-section.tsx",
+      "to": "contexts/language-context.tsx",
+      "kind": "imports"
+    },
+    {
+      "from": "components/courses-section.tsx",
+      "to": "lib/i18n-field.ts",
+      "kind": "imports"
+    },
+    {
+      "from": "components/courses-section.tsx",
+      "to": "lib/media.ts",
+      "kind": "imports"
+    },
+    {
+      "from": "components/courses-section.tsx",
+      "to": "lib/rich-text.tsx",
+      "kind": "imports"
+    },
+    {
+      "from": "components/courses-section.tsx",
+      "to": "services/courses.service.ts",
       "kind": "imports"
     },
     {
       "from": "components/education-section.tsx",
-      "to": "components/ui/card.tsx",
+      "to": "components/site/primitives.tsx",
       "kind": "imports"
     },
     {
@@ -2285,12 +2372,7 @@
     },
     {
       "from": "components/experience-section.tsx",
-      "to": "components/ui/badge.tsx",
-      "kind": "imports"
-    },
-    {
-      "from": "components/experience-section.tsx",
-      "to": "components/ui/card.tsx",
+      "to": "components/site/primitives.tsx",
       "kind": "imports"
     },
     {
@@ -2320,6 +2402,11 @@
     },
     {
       "from": "components/footer.tsx",
+      "to": "components/site/primitives.tsx",
+      "kind": "imports"
+    },
+    {
+      "from": "components/footer.tsx",
       "to": "contexts/language-context.tsx",
       "kind": "imports"
     },
@@ -2345,7 +2432,7 @@
     },
     {
       "from": "components/hero-section.tsx",
-      "to": "components/ui/button.tsx",
+      "to": "components/site/primitives.tsx",
       "kind": "imports"
     },
     {
@@ -2365,6 +2452,11 @@
     },
     {
       "from": "components/hero-section.tsx",
+      "to": "lib/icons.ts",
+      "kind": "imports"
+    },
+    {
+      "from": "components/hero-section.tsx",
       "to": "lib/media.ts",
       "kind": "imports"
     },
@@ -2375,12 +2467,22 @@
     },
     {
       "from": "components/hero-section.tsx",
+      "to": "repositories/about.repository.ts",
+      "kind": "imports"
+    },
+    {
+      "from": "components/hero-section.tsx",
       "to": "repositories/hero.repository.ts",
       "kind": "imports"
     },
     {
       "from": "components/hero-section.tsx",
       "to": "repositories/personal-info.repository.ts",
+      "kind": "imports"
+    },
+    {
+      "from": "components/hero-section.tsx",
+      "to": "services/projects.service.ts",
       "kind": "imports"
     },
     {
@@ -2410,12 +2512,12 @@
     },
     {
       "from": "components/navigation.tsx",
-      "to": "components/theme-toggle.tsx",
+      "to": "components/site/primitives.tsx",
       "kind": "imports"
     },
     {
       "from": "components/navigation.tsx",
-      "to": "components/ui/button.tsx",
+      "to": "components/theme-toggle.tsx",
       "kind": "imports"
     },
     {
@@ -2450,17 +2552,7 @@
     },
     {
       "from": "components/projects-section.tsx",
-      "to": "components/ui/badge.tsx",
-      "kind": "imports"
-    },
-    {
-      "from": "components/projects-section.tsx",
-      "to": "components/ui/button.tsx",
-      "kind": "imports"
-    },
-    {
-      "from": "components/projects-section.tsx",
-      "to": "components/ui/card.tsx",
+      "to": "components/site/primitives.tsx",
       "kind": "imports"
     },
     {
@@ -2475,17 +2567,12 @@
     },
     {
       "from": "components/projects-section.tsx",
-      "to": "lib/icons.ts",
-      "kind": "imports"
-    },
-    {
-      "from": "components/projects-section.tsx",
-      "to": "lib/media.ts",
-      "kind": "imports"
-    },
-    {
-      "from": "components/projects-section.tsx",
       "to": "lib/rich-text.tsx",
+      "kind": "imports"
+    },
+    {
+      "from": "components/projects-section.tsx",
+      "to": "repositories/projects.repository.ts",
       "kind": "imports"
     },
     {
@@ -2494,13 +2581,13 @@
       "kind": "imports"
     },
     {
-      "from": "components/skills-section.tsx",
-      "to": "components/ui/badge.tsx",
+      "from": "components/site/primitives.tsx",
+      "to": "lib/media.ts",
       "kind": "imports"
     },
     {
       "from": "components/skills-section.tsx",
-      "to": "components/ui/card.tsx",
+      "to": "components/site/primitives.tsx",
       "kind": "imports"
     },
     {
@@ -2885,6 +2972,11 @@
     },
     {
       "from": "lib/admin-store.ts",
+      "to": "content/courses.json",
+      "kind": "imports"
+    },
+    {
+      "from": "lib/admin-store.ts",
       "to": "content/education.json",
       "kind": "imports"
     },
@@ -2951,6 +3043,11 @@
     {
       "from": "lib/admin-store.ts",
       "to": "lib/local-cms.ts",
+      "kind": "imports"
+    },
+    {
+      "from": "lib/admin-store.ts",
+      "to": "repositories/courses.repository.ts",
       "kind": "imports"
     },
     {
@@ -3040,6 +3137,11 @@
     },
     {
       "from": "pages/home.tsx",
+      "to": "components/courses-section.tsx",
+      "kind": "imports"
+    },
+    {
+      "from": "pages/home.tsx",
       "to": "components/education-section.tsx",
       "kind": "imports"
     },
@@ -3114,6 +3216,11 @@
       "kind": "imports"
     },
     {
+      "from": "repositories/courses.repository.ts",
+      "to": "content/courses.json",
+      "kind": "imports"
+    },
+    {
       "from": "repositories/education.repository.ts",
       "to": "content/education.json",
       "kind": "imports"
@@ -3181,6 +3288,11 @@
     {
       "from": "repositories/training.repository.ts",
       "to": "content/training.json",
+      "kind": "imports"
+    },
+    {
+      "from": "services/courses.service.ts",
+      "to": "repositories/courses.repository.ts",
       "kind": "imports"
     },
     {

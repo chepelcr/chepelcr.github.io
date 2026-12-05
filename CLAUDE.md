@@ -235,7 +235,7 @@ bilingual copy with `pickLang(field, lang)` instead.
 
 - **`client/src/content/*.json`** — structured content entities (one file per section/concern):
   `personal-info`, `hero`, `about`, `skills`, `experience`, `education`, `certifications`,
-  `training`, `projects`, `contact`, `navigation`, `footer`, plus platform concerns
+  `training`, `projects`, `courses`, `contact`, `navigation`, `footer`, plus platform concerns
   `seo`, `branding`, `themes`, `media`, `inventory`.
 - **`client/src/translations/es.json` & `en.json`** — flat UI-chrome strings, consumed via
   `t("dot.key")` from `language-context.tsx`.
@@ -404,16 +404,26 @@ Error messages are in Spanish.
 
 ---
 
-## Styling Conventions
+## Styling Conventions (Material 3–inspired)
 
-- **Tailwind CSS with CSS variables** — theme switching is CSS-variable-based, not class-swapping
-- Dark mode: `class` strategy (`dark` class on `<html>`)
-- Custom utility classes in `index.css`:
-  - `.section-spacing` — vertical section padding
-  - `.container-spacing` — horizontal container padding
-  - `.gradient-bg` — section background gradients
-- Responsive breakpoints: mobile-first; `lg:` for desktop layouts (`flex-col lg:flex-row`)
-- shadcn/ui components are in `client/src/components/ui/` — prefer editing via shadcn CLI or carefully by hand
+- **Tokens** live in `client/src/index.css`: M3 roles (`--primary`, `--primary-container`,
+  `--secondary-container`, `--tertiary(-container)`, `--surface`, `--surface-container-{lowest,low,,high,highest}`,
+  `--on-surface(-variant)`, `--outline(-variant)`, `--elevation-1..3`) for light and `.dark`. The
+  shadcn tokens (`--card`, `--muted`, `--accent`…) are mapped onto these roles. Tailwind exposes them
+  as `bg-surface-low`, `text-on-surface-variant`, `bg-primary-container`, `text-tertiary`, etc.
+- **Theme content** (`themes.json`) seeds `primary/accent` (light) and `primaryDark/accentDark` (dark
+  tone of the same hue) plus surfaces; `brand-theme.ts` applies them at runtime.
+- **Primitives:** `.m3-card`, `.m3-card-elevated`, `.m3-btn` (+ `-filled`, `-tonal`, `-outlined`,
+  `-text`, `-lg`, `-sm`), `.m3-icon-btn`, `.m3-chip`, `.m3-chip-tonal`, `.m3-badge`, `.m3-eyebrow`,
+  `.m3-field` (filled text field), `.brand-panel` (logo panel tinted by `--brand`). Large radii
+  (cards 28px, panels 24px, pill buttons).
+- **Motion:** Framer Motion via `client/src/components/site/primitives.tsx` (`Reveal`, `Stagger` +
+  `fadeUp`, `SectionHeader`, `CountUp`, `BrandLogo`, `brandStyle`) with the M3 emphasized easing.
+  `App.tsx` wraps everything in `MotionConfig reducedMotion="user"`.
+- **Project/course logos** are official brand assets in `client/public/media/brands/` (registered in
+  `media.json`); `image` is the light-surface logo, `logoDark` the dark-surface variant,
+  `brandColor` tints the panel. Never use generic stock photos for products.
+- Font: Plus Jakarta Sans (loaded in `client/index.html`).
 
 ---
 

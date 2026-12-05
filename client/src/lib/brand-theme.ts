@@ -50,7 +50,7 @@ export function hexToHsl(hex: string): string {
  *
  * - --brand-* tokens are exposed on :root for reference.
  * - --navy / --slate are emitted as FULL hsl(...) strings (index.css
- *   consumes them as var(--navy) directly, including in .gradient-bg).
+ *   consumes them as var(--navy) directly, including in section backgrounds).
  * - Light-mode semantic tokens (--accent, --primary, --background) are
  *   scoped to ':root:not(.dark)' so the .dark block in index.css wins
  *   for dark mode.
@@ -67,6 +67,9 @@ export function applyBrandTheme(theme?: Theme): void {
   const navyLightHsl = hexToHsl(c.navyLight);
   const slateLightHsl = hexToHsl(c.slateLight);
   const navyDarkHsl = hexToHsl(c.navyDark);
+  // Optional dark-mode tones (M3 uses a lighter tone of the same hue on dark surfaces).
+  const accentDarkHsl = hexToHsl(c.accentDark || c.accent);
+  const primaryDarkHsl = hexToHsl(c.primaryDark || c.primary);
   const slateDarkHsl = hexToHsl(c.slateDark);
 
   const css = `:root {
@@ -83,15 +86,17 @@ export function applyBrandTheme(theme?: Theme): void {
 :root:not(.dark) {
   --accent: hsl(${accentHsl});
   --primary: hsl(${primaryHsl});
+  --surface: hsl(${backgroundHsl});
   --background: hsl(${backgroundHsl});
   --ring: hsl(${accentHsl});
 }
 .dark {
   --navy: hsl(${navyDarkHsl});
   --slate: hsl(${slateDarkHsl});
-  --accent: hsl(${accentHsl});
-  --primary: hsl(${primaryHsl});
-  --ring: hsl(${accentHsl});
+  --surface: hsl(${navyDarkHsl});
+  --accent: hsl(${accentDarkHsl});
+  --primary: hsl(${primaryDarkHsl});
+  --ring: hsl(${accentDarkHsl});
 }`;
 
   let style = document.getElementById(STYLE_ID) as HTMLStyleElement | null;

@@ -1,216 +1,173 @@
-import { Card, CardContent } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
-import { Badge } from "@/components/ui/badge";
+import { motion } from "framer-motion";
 import { useLanguage } from "@/contexts/language-context";
 import { getFeatured, getOther } from "@/services/projects.service";
+import type { Project } from "@/repositories/projects.repository";
 import { pickLang } from "@/lib/i18n-field";
 import { parseRichText } from "@/lib/rich-text";
-import { resolveIcon } from "@/lib/icons";
-import { resolveAssetUrl } from "@/lib/media";
-import {
-  Laptop,
-  Lock,
-  ExternalLink,
-} from "lucide-react";
+import { ArrowUpRight, Check, Github, LayoutGrid, Lock } from "lucide-react";
+import { BrandLogo, SectionHeader, Stagger, brandStyle, fadeUp } from "@/components/site/primitives";
 
-export default function ProjectsSection() {
-  const { t, language, navigateToSection } = useLanguage();
-  const mainProjects = getFeatured();
-  const otherProjects = getOther();
+function ProjectActions({ project, size = "md" }: { project: Project; size?: "md" | "sm" }) {
+  const { t, navigateToSection } = useLanguage();
+  const sizeClass = size === "sm" ? "m3-btn-sm" : "";
+  return (
+    <div className="flex flex-wrap items-center gap-2">
+      {project.accessMode === "link" && project.liveUrl ? (
+        <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className={`m3-btn m3-btn-filled ${sizeClass}`}>
+          {t("projects.accessSite")}
+          <ArrowUpRight className="h-4 w-4" />
+        </a>
+      ) : (
+        <button className={`m3-btn m3-btn-tonal ${sizeClass}`} onClick={() => navigateToSection("contact")}>
+          <Lock className="h-4 w-4" />
+          {t("projects.requestAccess")}
+        </button>
+      )}
+      {project.githubUrl ? (
+        <a
+          href={project.githubUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="m3-icon-btn"
+          aria-label={t("projects.visitGithub")}
+          title={t("projects.visitGithub")}
+        >
+          <Github className="h-5 w-5" />
+        </a>
+      ) : null}
+    </div>
+  );
+}
 
-  const handleRequestAccess = () => {
-    navigateToSection("contact");
-  };
+function FeaturedCard({ project, wide }: { project: Project; wide: boolean }) {
+  const { t, language } = useLanguage();
+  const title = pickLang(project.title, language);
 
   return (
-    <section id="projects" className="section-spacing bg-slate">
-      <div className="container-spacing">
-        <h2 className="text-3xl lg:text-4xl font-bold text-center mb-16">
-          <Laptop className="inline-block text-accent mr-4" />
-          {t("projects.title")}
-        </h2>
+    <motion.article
+      variants={fadeUp}
+      whileHover={{ y: -6 }}
+      transition={{ type: "spring", stiffness: 300, damping: 26 }}
+      className={`group m3-card-elevated m3-interactive flex flex-col overflow-hidden p-3 ${
+        wide ? "lg:col-span-2 lg:flex-row" : ""
+      }`}
+    >
+      <div
+        style={brandStyle(project.brandColor)}
+        className={`brand-panel relative flex items-center justify-center overflow-hidden ${
+          wide ? "min-h-[220px] lg:w-[42%] lg:min-h-[360px]" : "h-[200px]"
+        }`}
+      >
+        <span
+          aria-hidden
+          className="brand-dot absolute -right-10 -top-10 h-40 w-40 rounded-full opacity-[0.12] transition-transform duration-700 group-hover:scale-125"
+        />
+        <BrandLogo
+          src={project.image}
+          darkSrc={project.logoDark}
+          alt={title}
+          className={`relative w-auto object-contain drop-shadow-sm transition-transform duration-700 ease-out group-hover:scale-[1.06] ${
+            wide ? "max-h-40 max-w-[70%]" : "max-h-32 max-w-[65%]"
+          }`}
+        />
+      </div>
 
-        {/* Beauty Market SaaS - Full Width Row */}
-        <div className="mb-12">
-          <Card className="bg-card border-border card-hover h-full">
-            <CardContent className="p-8 h-full flex flex-col lg:flex-row gap-8">
-              <div className="lg:w-1/3">
-                <img
-                  src={resolveAssetUrl(mainProjects[0].image)}
-                  alt={pickLang(mainProjects[0].title, language)}
-                  className="rounded-lg w-full h-48 lg:h-full object-cover"
-                />
-              </div>
-              <div className="lg:w-2/3 flex flex-col">
-                <h3 className="text-2xl font-semibold mb-4 text-accent">
-                  {pickLang(mainProjects[0].title, language)}
-                </h3>
-                <p className="text-muted-foreground leading-relaxed mb-6">
-                  {parseRichText(pickLang(mainProjects[0].description, language))}
-                </p>
-
-                {mainProjects[0].features && mainProjects[0].features.length > 0 && (
-                  <div className="mb-6">
-                    <h4 className="font-semibold mb-3">{t("projects.characteristics")}</h4>
-                    <ul className="text-muted-foreground space-y-2">
-                      {mainProjects[0].features.map((feature, featureIndex) => (
-                        <li key={featureIndex} className="flex items-center">
-                          <span className="text-accent mr-2">✓</span>
-                          {parseRichText(pickLang(feature, language))}
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                )}
-
-                <div className="mb-6 flex-grow">
-                  <h4 className="font-semibold mb-3">{t("projects.technologiesUsed")}</h4>
-                  <div className="flex flex-wrap gap-2">
-                    {mainProjects[0].technologies.map((tech, techIndex) => (
-                      <Badge key={techIndex} className="bg-accent text-accent-foreground">
-                        {tech}
-                      </Badge>
-                    ))}
-                  </div>
-                </div>
-
-                <div className="flex flex-col sm:flex-row gap-4 mt-auto">
-                  {mainProjects[0].accessMode === "link" ? (
-                    <Button
-                      className="bg-accent text-accent-foreground hover:bg-accent/90"
-                      asChild
-                    >
-                      <a href={mainProjects[0].liveUrl} target="_blank" rel="noopener noreferrer">
-                        <ExternalLink className="mr-2 h-4 w-4" />
-                        {t("projects.accessSite")}
-                      </a>
-                    </Button>
-                  ) : (
-                    <Button
-                      className="bg-accent text-accent-foreground hover:bg-accent/90"
-                      onClick={handleRequestAccess}
-                    >
-                      <Lock className="mr-2 h-4 w-4" />
-                      {t("projects.requestAccess")}
-                    </Button>
-                  )}
-                </div>
-              </div>
-            </CardContent>
-          </Card>
+      <div className={`flex flex-1 flex-col p-4 sm:p-5 ${wide ? "lg:p-8" : ""}`}>
+        <div className="flex flex-wrap items-center gap-2">
+          <span className="m3-chip-tonal">{project.type}</span>
         </div>
+        <h3 className={`mt-4 font-bold tracking-tight ${wide ? "text-3xl" : "text-2xl"}`}>{title}</h3>
+        {project.tagline ? (
+          <p className="mt-1 font-semibold text-primary">{pickLang(project.tagline, language)}</p>
+        ) : null}
+        <p className="mt-3 leading-relaxed text-on-surface-variant">
+          {parseRichText(pickLang(project.description, language))}
+        </p>
 
-        {/* Video Transcription and Linux Commands - Two Column Row */}
-        <div className="grid md:grid-cols-2 gap-8 mb-16">
-          {mainProjects.slice(1).map((project, index) => (
-            <Card key={index + 1} className="bg-card border-border card-hover h-full">
-              <CardContent className="p-8 h-full flex flex-col">
-                <div className="mb-6">
-                  <img
-                    src={resolveAssetUrl(project.image)}
-                    alt={pickLang(project.title, language)}
-                    className="rounded-lg w-full h-48 object-cover"
-                  />
-                </div>
-                <h3 className="text-2xl font-semibold mb-4 text-accent">
-                  {pickLang(project.title, language)}
-                </h3>
-                <p className="text-muted-foreground leading-relaxed mb-6">
-                  {parseRichText(pickLang(project.description, language))}
-                </p>
+        {project.features.length > 0 && (
+          <ul className={`mt-5 grid gap-2.5 ${wide ? "sm:grid-cols-2" : ""}`}>
+            {project.features.map((feature, i) => (
+              <li key={i} className="flex items-start gap-2.5 text-sm text-on-surface">
+                <span className="mt-0.5 flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-full bg-primary-container text-primary-container-foreground">
+                  <Check className="h-3 w-3" />
+                </span>
+                {parseRichText(pickLang(feature, language))}
+              </li>
+            ))}
+          </ul>
+        )}
 
-                {project.features && project.features.length > 0 && (
-                  <div className="mb-6">
-                    <h4 className="font-semibold mb-3">{t("projects.characteristics")}</h4>
-                    <ul className="text-muted-foreground space-y-2">
-                      {project.features.map((feature, featureIndex) => (
-                        <li key={featureIndex} className="flex items-center">
-                          <span className="text-accent mr-2">✓</span>
-                          {parseRichText(pickLang(feature, language))}
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                )}
-
-                <div className="mb-6 flex-grow">
-                  <h4 className="font-semibold mb-3">
-                    {project.features && project.features.length > 0 ? t("projects.technologies") : t("projects.technologiesUsed")}
-                  </h4>
-                  <div className="flex flex-wrap gap-2">
-                    {project.technologies.map((tech, techIndex) => (
-                      <Badge key={techIndex} className="bg-accent text-accent-foreground">
-                        {tech}
-                      </Badge>
-                    ))}
-                  </div>
-                </div>
-
-                <div className="flex flex-col sm:flex-row gap-4 mt-auto">
-                  {project.accessMode === "link" ? (
-                    <Button
-                      className="bg-accent text-accent-foreground hover:bg-accent/90"
-                      asChild
-                    >
-                      <a href={project.liveUrl} target="_blank" rel="noopener noreferrer">
-                        <ExternalLink className="mr-2 h-4 w-4" />
-                        {t("projects.accessSite")}
-                      </a>
-                    </Button>
-                  ) : (
-                    <Button
-                      className="bg-accent text-accent-foreground hover:bg-accent/90"
-                      onClick={handleRequestAccess}
-                    >
-                      <Lock className="mr-2 h-4 w-4" />
-                      {t("projects.requestAccess")}
-                    </Button>
-                  )}
-                </div>
-              </CardContent>
-            </Card>
+        <div className="mt-5 flex flex-wrap gap-1.5" aria-label={t("projects.technologiesUsed")}>
+          {project.technologies.map((tech) => (
+            <span key={tech} className="rounded-md bg-surface-high px-2 py-1 text-xs font-medium text-on-surface-variant">
+              {tech}
+            </span>
           ))}
         </div>
 
-        {/* Additional Projects Preview */}
-        <div className="text-center mt-16">
-          <h3 className="text-xl font-semibold mb-8 text-accent">{t("projects.otherProjects")}</h3>
-          <div className="grid md:grid-cols-1 gap-6 max-w-md mx-auto">
-            {otherProjects.map((project, index) => {
-              const ProjectIcon = resolveIcon((project as any).iconName);
-              return (
-              <Card key={index} className="bg-card border-border card-hover">
-                <CardContent className="p-6 text-center">
-                  <ProjectIcon className="h-12 w-12 text-accent mx-auto mb-4" />
-                  <h4 className="font-semibold mb-2">{pickLang(project.title, language)}</h4>
-                  <p className="text-muted-foreground text-sm mb-4">{parseRichText(pickLang(project.description, language))}</p>
-                  {project.accessMode === "link" && project.liveUrl ? (
-                    <Button
-                      size="sm"
-                      className="bg-accent text-accent-foreground hover:bg-accent/90"
-                      asChild
-                    >
-                      <a href={project.liveUrl} target="_blank" rel="noopener noreferrer">
-                        <ExternalLink className="mr-2 h-4 w-4" />
-                        {t("projects.accessSite")}
-                      </a>
-                    </Button>
-                  ) : (
-                    <Button
-                      size="sm"
-                      className="bg-accent text-accent-foreground hover:bg-accent/90"
-                      onClick={handleRequestAccess}
-                    >
-                      <Lock className="mr-2 h-4 w-4" />
-                      {t("projects.requestAccess")}
-                    </Button>
-                  )}
-                </CardContent>
-              </Card>
-              );
-            })}
-          </div>
+        <div className="mt-auto pt-6">
+          <ProjectActions project={project} />
         </div>
+      </div>
+    </motion.article>
+  );
+}
+
+export default function ProjectsSection() {
+  const { t, language } = useLanguage();
+  const featured = getFeatured();
+  const other = getOther();
+
+  return (
+    <section className="section-spacing bg-surface-low">
+      <div className="container-spacing">
+        <SectionHeader icon={LayoutGrid} eyebrow={t("projects.title")} title={t("projects.subtitle")} />
+
+        <Stagger className="grid gap-5 lg:grid-cols-2" gap={0.1}>
+          {featured.map((project, index) => (
+            <FeaturedCard key={project.id} project={project} wide={index === 0} />
+          ))}
+        </Stagger>
+
+        {other.length > 0 && (
+          <div className="mt-14">
+            <h3 className="mb-5 text-center text-lg font-bold">{t("projects.otherProjects")}</h3>
+            <Stagger className="mx-auto grid max-w-3xl gap-4" gap={0.08}>
+              {other.map((project) => (
+                <motion.article
+                  key={project.id}
+                  variants={fadeUp}
+                  whileHover={{ y: -4 }}
+                  className="m3-card-elevated m3-interactive flex flex-col items-center gap-5 p-4 sm:flex-row"
+                >
+                  <div
+                    style={brandStyle(project.brandColor)}
+                    className="brand-panel flex h-24 w-full shrink-0 items-center justify-center sm:w-32"
+                  >
+                    <BrandLogo
+                      src={project.image}
+                      darkSrc={project.logoDark}
+                      alt={pickLang(project.title, language)}
+                      className="max-h-14 w-auto max-w-[70%] object-contain"
+                    />
+                  </div>
+                  <div className="min-w-0 flex-1 text-center sm:text-left">
+                    <h4 className="text-lg font-bold">{pickLang(project.title, language)}</h4>
+                    {project.tagline ? (
+                      <p className="text-sm font-semibold text-primary">{pickLang(project.tagline, language)}</p>
+                    ) : null}
+                    <p className="mt-1.5 text-sm leading-relaxed text-on-surface-variant">
+                      {parseRichText(pickLang(project.description, language))}
+                    </p>
+                  </div>
+                  <div className="shrink-0">
+                    <ProjectActions project={project} size="sm" />
+                  </div>
+                </motion.article>
+              ))}
+            </Stagger>
+          </div>
+        )}
       </div>
     </section>
   );

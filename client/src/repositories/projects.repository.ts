@@ -10,9 +10,16 @@ interface LocalizedText {
 export interface Project {
   id: string;
   title: LocalizedText;
+  /** Short one-line pitch shown under the title. */
+  tagline?: LocalizedText;
   description: LocalizedText;
   type: string;
+  /** Logo (or image) for light surfaces. */
   image: string;
+  /** Optional logo variant for dark surfaces. */
+  logoDark?: string;
+  /** Brand hex used to tint the logo panel. */
+  brandColor?: string;
   technologies: string[];
   features: LocalizedText[];
   githubUrl?: string;

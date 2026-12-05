@@ -7,6 +7,7 @@ import SkillsSection from "@/components/skills-section";
 import ExperienceSection from "@/components/experience-section";
 import EducationSection from "@/components/education-section";
 import ProjectsSection from "@/components/projects-section";
+import CoursesSection from "@/components/courses-section";
 import ContactSection from "@/components/contact-section";
 import Footer from "@/components/footer";
 import {useLanguage, type Section} from "@/contexts/language-context";
@@ -48,7 +49,7 @@ export default function Home() {
             ticking = true;
 
             requestAnimationFrame(() => {
-                const sections = ["home", "about", "education", "experience", "skills", "projects", "contact"];
+                const sections = ["home", "about", "education", "experience", "skills", "projects", "courses", "contact"];
                 const scrollPosition = window.scrollY + 150; // Account for fixed nav
 
                 let currentSection = "home";
@@ -80,7 +81,7 @@ export default function Home() {
     }, [language]);
 
     return (
-        <div className="min-h-screen bg-navy text-foreground">
+        <div className="min-h-screen bg-background text-foreground">
             <Navigation/>
             <div id="home">
                 <HeroSection/>
@@ -99,6 +100,9 @@ export default function Home() {
             </div>
             <div id="projects">
                 <ProjectsSection/>
+            </div>
+            <div id="courses">
+                <CoursesSection/>
             </div>
             <div id="contact">
                 <ContactSection/>

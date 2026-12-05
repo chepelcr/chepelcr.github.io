@@ -20,6 +20,8 @@ type Theme = Themes[number];
 const COLOR_KEYS: Array<{ key: keyof Theme["colors"]; label: { es: string; en: string } }> = [
   { key: "accent", label: { es: "Acento", en: "Accent" } },
   { key: "primary", label: { es: "Primario", en: "Primary" } },
+  { key: "accentDark", label: { es: "Acento (oscuro)", en: "Accent (dark)" } },
+  { key: "primaryDark", label: { es: "Primario (oscuro)", en: "Primary (dark)" } },
   { key: "background", label: { es: "Fondo", en: "Background" } },
   { key: "navyLight", label: { es: "Azul marino (claro)", en: "Navy (light)" } },
   { key: "slateLight", label: { es: "Pizarra (claro)", en: "Slate (light)" } },
@@ -39,13 +41,15 @@ const emptyTheme = (name: string): Theme => ({
   name,
   isActive: false,
   colors: {
-    accent: "#a3e635",
-    primary: "#a3e635",
-    background: "#ffffff",
-    navyLight: "#f1f5f9",
-    slateLight: "#ffffff",
-    navyDark: "#1c2333",
-    slateDark: "#2c3444",
+    accent: "#3f6833",
+    primary: "#3f6833",
+    accentDark: "#a5d394",
+    primaryDark: "#a5d394",
+    background: "#f7f9f1",
+    navyLight: "#f7f9f1",
+    slateLight: "#eef2e8",
+    navyDark: "#111410",
+    slateDark: "#181c16",
   },
 });
 

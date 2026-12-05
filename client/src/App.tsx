@@ -6,6 +6,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { ThemeProvider } from "@/components/theme-provider";
 import { LanguageProvider } from "@/contexts/language-context";
 import { useEffect } from "react";
+import { MotionConfig } from "framer-motion";
 import { ADMIN_ENABLED } from "@/lib/admin-enabled";
 import AdminRouter from "@/components/admin/AdminRouter";
 import Home from "@/pages/home";
@@ -49,10 +50,12 @@ function App() {
       <ThemeProvider defaultTheme="dark" storageKey="portfolio-theme">
         <LanguageProvider>
           <TooltipProvider delayDuration={200} skipDelayDuration={400}>
-            <div className="scroll-smooth">
-              <Toaster />
-              <Router />
-            </div>
+            <MotionConfig reducedMotion="user">
+              <div className="scroll-smooth">
+                <Toaster />
+                <Router />
+              </div>
+            </MotionConfig>
           </TooltipProvider>
         </LanguageProvider>
       </ThemeProvider>

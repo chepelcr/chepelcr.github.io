@@ -5,7 +5,7 @@ import esTranslations from "@/translations/es.json";
 import enTranslations from "@/translations/en.json";
 
 export type Language = "es" | "en";
-export type Section = "home" | "about" | "skills" | "experience" | "education" | "projects" | "contact";
+export type Section = "home" | "about" | "skills" | "experience" | "education" | "projects" | "courses" | "contact";
 
 export type {CVData};
 

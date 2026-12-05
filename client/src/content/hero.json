@@ -15,7 +15,7 @@
     "es": "Construyo y opero productos web de punta a punta —plataformas multi-tenant, APIs serverless en AWS, SDKs y design systems— dirigiendo agentes de IA como método principal de implementación.",
     "en": "I build and run web products end to end —multi-tenant platforms, serverless APIs on AWS, SDKs and design systems— directing AI coding agents as my primary implementation method."
   },
-  "photo": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600",
+  "photo": "",
   "ctaContactIcon": "mail",
   "ctaDownloadIcon": "download"
 }

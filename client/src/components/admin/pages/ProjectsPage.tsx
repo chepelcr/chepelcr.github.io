@@ -29,9 +29,12 @@ function emptyProject(): Project {
   return {
     id: "",
     title: { es: "", en: "" },
+    tagline: { es: "", en: "" },
     description: { es: "", en: "" },
     type: "",
     image: "",
+    logoDark: "",
+    brandColor: "",
     technologies: [],
     features: [],
     githubUrl: "",
@@ -67,7 +70,10 @@ export default function ProjectsPage() {
       title: "Título",
       description: "Descripción",
       type: "Tipo",
-      image: "Imagen",
+      image: "Logo o imagen",
+      tagline: "Frase corta",
+      logoDark: "Logo para fondo oscuro",
+      brandColor: "Color de marca (hex)",
       linksAccess: "Enlaces y acceso",
       githubUrl: "URL de GitHub",
       liveUrl: "URL en vivo",
@@ -101,7 +107,10 @@ export default function ProjectsPage() {
       title: "Title",
       description: "Description",
       type: "Type",
-      image: "Image",
+      image: "Logo or image",
+      tagline: "Tagline",
+      logoDark: "Logo for dark surfaces",
+      brandColor: "Brand color (hex)",
       linksAccess: "Links & access",
       githubUrl: "GitHub URL",
       liveUrl: "Live URL",
@@ -167,12 +176,14 @@ export default function ProjectsPage() {
     setForm((prev) => (prev ? { ...prev, [key]: value } : prev));
 
   const setFormBilingual = (
-    key: "title" | "description",
+    key: "title" | "tagline" | "description",
     lang: "es" | "en",
     value: string,
   ) =>
     setForm((prev) =>
-      prev ? { ...prev, [key]: { ...prev[key], [lang]: value } } : prev,
+      prev
+        ? { ...prev, [key]: { ...(prev[key] ?? { es: "", en: "" }), [lang]: value } }
+        : prev,
     );
 
   const setTechnologies = (raw: string) =>
@@ -337,6 +348,12 @@ export default function ProjectsPage() {
                 en={form.title.en}
                 onChange={(lang, value) => setFormBilingual("title", lang, value)}
               />
+              <BilingualField
+                label={T.tagline}
+                es={form.tagline?.es ?? ""}
+                en={form.tagline?.en ?? ""}
+                onChange={(lang, value) => setFormBilingual("tagline", lang, value)}
+              />
               <BilingualTextArea
                 label={T.description}
                 es={form.description.es}
@@ -356,6 +373,19 @@ export default function ProjectsPage() {
                   label={T.image}
                   value={form.image}
                   onChange={(value) => setFormField("image", value)}
+                />
+              </div>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <MediaPicker
+                  label={T.logoDark}
+                  value={form.logoDark ?? ""}
+                  onChange={(value) => setFormField("logoDark", value)}
+                />
+                <TextField
+                  label={T.brandColor}
+                  value={form.brandColor ?? ""}
+                  placeholder="#7a2318"
+                  onChange={(value) => setFormField("brandColor", value)}
                 />
               </div>
             </BilingualSection>

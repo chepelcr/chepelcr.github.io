@@ -12,7 +12,7 @@ export function useScrollSpy({ language, currentSection }: UseScrollSpyProps) {
   const isScrollingRef = useRef(false);
 
   useEffect(() => {
-    const sections: Section[] = ["home", "about", "skills", "experience", "education", "projects", "contact"];
+    const sections: Section[] = ["home", "about", "skills", "experience", "education", "projects", "courses", "contact"];
     
     const observer = new IntersectionObserver(
       (entries) => {

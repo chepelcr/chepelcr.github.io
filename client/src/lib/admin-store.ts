@@ -18,9 +18,12 @@ import training from "@/content/training.json";
 import projectsData from "@/content/projects.json";
 import media from "@/content/media.json";
 import simpleCv from "@/content/simple-cv.json";
+import coursesData from "@/content/courses.json";
 import type { Project } from "@/repositories/projects.repository";
+import type { Course } from "@/repositories/courses.repository";
 
 const projects = projectsData as Project[];
+const courses = coursesData as Course[];
 
 /** Maps a content filename to its slice key in the store. */
 export const ENTITY_BY_FILE: Record<string, string> = {
@@ -39,6 +42,7 @@ export const ENTITY_BY_FILE: Record<string, string> = {
   "certifications.json": "certifications",
   "training.json": "training",
   "projects.json": "projects",
+  "courses.json": "courses",
   "media.json": "media",
   "simple-cv.json": "simpleCv",
 };
@@ -74,6 +78,8 @@ interface AdminStoreState {
   setTraining: (value: typeof training) => void;
   projects: Project[];
   setProjects: (value: Project[]) => void;
+  courses: Course[];
+  setCourses: (value: Course[]) => void;
   media: typeof media;
   setMedia: (value: typeof media) => void;
   simpleCv: typeof simpleCv;
@@ -115,6 +121,8 @@ export const useAdminStore = /*#__PURE__*/ create<AdminStoreState>((set) => ({
   setTraining: (value) => set({ training: value }),
   projects,
   setProjects: (value) => set({ projects: value }),
+  courses,
+  setCourses: (value) => set({ courses: value }),
   media,
   setMedia: (value) => set({ media: value }),
   simpleCv,
@@ -136,6 +144,7 @@ export const useAdminStore = /*#__PURE__*/ create<AdminStoreState>((set) => ({
     "certifications.json": JSON.stringify(certifications),
     "training.json": JSON.stringify(training),
     "projects.json": JSON.stringify(projects),
+    "courses.json": JSON.stringify(courses),
     "media.json": JSON.stringify(media),
     "simple-cv.json": JSON.stringify(simpleCv),
   },

@@ -1,0 +1,28 @@
+[
+  {
+    "id": "linux",
+    "title": { "es": "Comandos Linux", "en": "Linux Commands" },
+    "tagline": {
+      "es": "Un curso interactivo para dominar la terminal",
+      "en": "An interactive course to master the terminal"
+    },
+    "description": {
+      "es": "Curso dinámico para aprender Linux desde cero haciendo: lecciones paso a paso, ejercicios en la terminal y progreso que se guarda en tu cuenta. Disponible en español e inglés, con modo claro y oscuro y navegación completa con teclado.",
+      "en": "A hands-on course to learn Linux from scratch: step-by-step lessons, terminal exercises and progress saved to your account. Available in Spanish and English, with light and dark mode and full keyboard navigation."
+    },
+    "level": { "es": "Principiante a intermedio", "en": "Beginner to intermediate" },
+    "image": "/media/brands/linux-tux.webp",
+    "brandColor": "#f5b700",
+    "topics": [
+      { "es": "Navegación y archivos", "en": "Navigation and files" },
+      { "es": "Permisos y usuarios", "en": "Permissions and users" },
+      { "es": "Procesos y redes", "en": "Processes and networking" },
+      { "es": "Scripts y automatización", "en": "Scripting and automation" }
+    ],
+    "preview": ["$ ls -la ~/proyectos", "$ chmod +x deploy.sh", "$ ps aux | grep node", "$ ./deploy.sh && echo listo"],
+    "technologies": ["React 19", "TypeScript", "Vite", "Cognito", "Vitest"],
+    "liveUrl": "https://linux.jcampos.dev",
+    "featured": true,
+    "order": 1
+  }
+]

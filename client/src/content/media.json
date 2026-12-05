@@ -16,79 +16,154 @@
       "createdAt": "2026-01-01T00:00:00Z"
     },
     {
-      "id": "media-hero",
+      "id": "media-brand-tsuru",
       "kind": "image",
-      "source": "external",
-      "path": "",
-      "url": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600",
-      "filename": "hero.jpg",
-      "mime": "image/jpeg",
-      "size": 0,
+      "source": "local",
+      "path": "/media/brands/tsuru.webp",
+      "url": "",
+      "filename": "tsuru.webp",
+      "mime": "image/webp",
+      "size": 33866,
       "alt": {
-        "es": "Imagen de portada",
-        "en": "Hero image"
+        "es": "Logo de Tsuru",
+        "en": "Tsuru logo"
       },
-      "createdAt": "2026-01-01T00:00:00Z"
+      "createdAt": "2026-12-05T00:00:00Z"
     },
     {
-      "id": "media-beautymarket",
+      "id": "media-brand-tsuru-white",
       "kind": "image",
-      "source": "external",
-      "path": "",
-      "url": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
-      "filename": "beautymarket.jpg",
-      "mime": "image/jpeg",
-      "size": 0,
+      "source": "local",
+      "path": "/media/brands/tsuru-white.webp",
+      "url": "",
+      "filename": "tsuru-white.webp",
+      "mime": "image/webp",
+      "size": 40664,
       "alt": {
-        "es": "Proyecto BeautyMarket",
-        "en": "BeautyMarket project"
+        "es": "Logo de Tsuru (claro)",
+        "en": "Tsuru logo (light)"
       },
-      "createdAt": "2026-01-01T00:00:00Z"
+      "createdAt": "2026-12-05T00:00:00Z"
     },
     {
-      "id": "media-video-transcript",
+      "id": "media-brand-sokol",
       "kind": "image",
-      "source": "external",
-      "path": "",
-      "url": "https://images.unsplash.com/photo-1478737270239-2f02b77fc618?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
-      "filename": "video-transcript.jpg",
-      "mime": "image/jpeg",
-      "size": 0,
+      "source": "local",
+      "path": "/media/brands/sokol.svg",
+      "url": "",
+      "filename": "sokol.svg",
+      "mime": "image/svg+xml",
+      "size": 6795,
       "alt": {
-        "es": "Proyecto Transcripción de Video con IA",
-        "en": "AI Video Transcription project"
+        "es": "Logo de Sóköl",
+        "en": "Sóköl logo"
       },
-      "createdAt": "2026-01-01T00:00:00Z"
+      "createdAt": "2026-12-05T00:00:00Z"
     },
     {
-      "id": "media-linux",
+      "id": "media-brand-ditso",
       "kind": "image",
-      "source": "external",
-      "path": "",
-      "url": "https://images.unsplash.com/photo-1629654297299-c8506221ca97?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
-      "filename": "linux.jpg",
-      "mime": "image/jpeg",
-      "size": 0,
+      "source": "local",
+      "path": "/media/brands/ditso.svg",
+      "url": "",
+      "filename": "ditso.svg",
+      "mime": "image/svg+xml",
+      "size": 7418,
       "alt": {
-        "es": "Proyecto Comandos Linux",
-        "en": "Linux Commands project"
+        "es": "Logo de Ditsö",
+        "en": "Ditsö logo"
       },
-      "createdAt": "2026-01-01T00:00:00Z"
+      "createdAt": "2026-12-05T00:00:00Z"
     },
     {
-      "id": "media-erp",
+      "id": "media-brand-ditso-white",
       "kind": "image",
-      "source": "external",
-      "path": "",
-      "url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
-      "filename": "erp.jpg",
-      "mime": "image/jpeg",
-      "size": 0,
+      "source": "local",
+      "path": "/media/brands/ditso-white.svg",
+      "url": "",
+      "filename": "ditso-white.svg",
+      "mime": "image/svg+xml",
+      "size": 7400,
       "alt": {
-        "es": "Sistema ERP",
-        "en": "ERP system"
+        "es": "Logo de Ditsö (claro)",
+        "en": "Ditsö logo (light)"
       },
-      "createdAt": "2026-01-01T00:00:00Z"
+      "createdAt": "2026-12-05T00:00:00Z"
+    },
+    {
+      "id": "media-brand-ujto",
+      "kind": "image",
+      "source": "local",
+      "path": "/media/brands/ujto.webp",
+      "url": "",
+      "filename": "ujto.webp",
+      "mime": "image/webp",
+      "size": 7732,
+      "alt": {
+        "es": "Logo de Ujtö̀",
+        "en": "Ujtö̀ logo"
+      },
+      "createdAt": "2026-12-05T00:00:00Z"
+    },
+    {
+      "id": "media-brand-ujto-white",
+      "kind": "image",
+      "source": "local",
+      "path": "/media/brands/ujto-white.webp",
+      "url": "",
+      "filename": "ujto-white.webp",
+      "mime": "image/webp",
+      "size": 5504,
+      "alt": {
+        "es": "Logo de Ujtö̀ (claro)",
+        "en": "Ujtö̀ logo (light)"
+      },
+      "createdAt": "2026-12-05T00:00:00Z"
+    },
+    {
+      "id": "media-brand-churchill",
+      "kind": "image",
+      "source": "local",
+      "path": "/media/brands/churchill.webp",
+      "url": "",
+      "filename": "churchill.webp",
+      "mime": "image/webp",
+      "size": 29224,
+      "alt": {
+        "es": "Logo de La Ruta del Churchill",
+        "en": "La Ruta del Churchill logo"
+      },
+      "createdAt": "2026-12-05T00:00:00Z"
+    },
+    {
+      "id": "media-brand-rifas",
+      "kind": "image",
+      "source": "local",
+      "path": "/media/brands/rifas.webp",
+      "url": "",
+      "filename": "rifas.webp",
+      "mime": "image/webp",
+      "size": 13642,
+      "alt": {
+        "es": "Logo de rifas",
+        "en": "Raffles logo"
+      },
+      "createdAt": "2026-12-05T00:00:00Z"
+    },
+    {
+      "id": "media-brand-linux-tux",
+      "kind": "image",
+      "source": "local",
+      "path": "/media/brands/linux-tux.webp",
+      "url": "",
+      "filename": "linux-tux.webp",
+      "mime": "image/webp",
+      "size": 13770,
+      "alt": {
+        "es": "Tux, mascota de Linux",
+        "en": "Tux, the Linux mascot"
+      },
+      "createdAt": "2026-12-05T00:00:00Z"
     }
   ]
 }

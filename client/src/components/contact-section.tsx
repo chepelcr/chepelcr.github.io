@@ -1,11 +1,7 @@
 import { useState } from "react";
-import { Card, CardContent } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
-import { Label } from "@/components/ui/label";
+import { motion } from "framer-motion";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
-import { Badge } from "@/components/ui/badge";
+import { Reveal, SectionHeader, Stagger, fadeUp } from "@/components/site/primitives";
 import { useToast } from "@/hooks/use-toast";
 import { useLanguage } from "@/contexts/language-context";
 import { downloadCV } from "@/utils/pdf-generator";
@@ -78,7 +74,7 @@ export default function ContactSection() {
   });
   const { toast } = useToast();
 
-  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [isSubmitting] = useState(false);
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -106,173 +102,160 @@ export default function ContactSection() {
   };
 
   return (
-    <section id="contact" className="section-spacing bg-navy">
+    <section className="section-spacing bg-surface-low">
       <div className="container-spacing">
-        <h2 className="text-3xl lg:text-4xl font-bold text-center mb-16">
-          <Mail className="inline-block text-accent mr-4" />
-          {t("contact.title")}
-        </h2>
-        
-        <div className="grid lg:grid-cols-2 gap-12 items-start">
-          {/* Contact Info */}
-          <div className="space-y-8">
-            <Card className="bg-card border-border">
-              <CardContent className="p-8">
-                <h3 className="text-2xl font-semibold mb-6 text-accent">
-                  {t("contact.contactInfo")}
-                </h3>
-                <div className="space-y-6">
-                  {contactInfo.map((item, index) => (
-                    <div key={index} className="flex items-center space-x-4">
-                      <div className="bg-accent text-accent-foreground w-12 h-12 rounded-full flex items-center justify-center">
+        <SectionHeader icon={Mail} eyebrow={t("contact.title")} title={t("contact.subtitleShort")} />
+
+        <div className="grid items-start gap-5 lg:grid-cols-[0.9fr_1.1fr]">
+          <Stagger className="space-y-5" gap={0.08}>
+            <motion.div variants={fadeUp} className="m3-card-elevated p-6 sm:p-8">
+              <h3 className="text-lg font-bold">{t("contact.contactInfo")}</h3>
+              <ul className="mt-5 space-y-1">
+                {contactInfo.map((item, index) => {
+                  const body = (
+                    <>
+                      <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-primary-container text-primary-container-foreground">
                         <item.icon className="h-5 w-5" />
-                      </div>
-                      <div>
-                        <p className="font-semibold">{item.label}</p>
-                        {item.href ? (
-                          <a 
-                            href={item.href}
-                            className="text-muted-foreground hover:text-accent transition-colors"
-                            target={item.href.startsWith("http") ? "_blank" : undefined}
-                            rel={item.href.startsWith("http") ? "noopener noreferrer" : undefined}
-                          >
-                            {item.value}
-                          </a>
-                        ) : (
-                          <p className="text-muted-foreground">{item.value}</p>
-                        )}
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </CardContent>
-            </Card>
+                      </span>
+                      <span className="min-w-0">
+                        <span className="block text-xs font-medium text-on-surface-variant">{item.label}</span>
+                        <span className="block truncate font-semibold">{item.value}</span>
+                      </span>
+                    </>
+                  );
+                  return (
+                    <li key={index}>
+                      {item.href ? (
+                        <a
+                          href={item.href}
+                          target={item.href.startsWith("http") ? "_blank" : undefined}
+                          rel={item.href.startsWith("http") ? "noopener noreferrer" : undefined}
+                          className="flex items-center gap-4 rounded-2xl p-2 transition-colors hover:bg-surface-container"
+                        >
+                          {body}
+                        </a>
+                      ) : (
+                        <div className="flex items-center gap-4 p-2">{body}</div>
+                      )}
+                    </li>
+                  );
+                })}
+              </ul>
+            </motion.div>
 
-            <Card className="bg-card border-border">
-              <CardContent className="p-8">
-                <h3 className="text-2xl font-semibold mb-6 text-accent flex items-center">
-                  <Clock className="mr-3" />
-                  {t("contact.availability")}
-                </h3>
-                <div className="space-y-4">
-                  {availability.map((item, index) => (
-                    <div key={index} className="flex items-center justify-between">
-                      <span>{item.service}</span>
-                      <Badge 
-                        className={`${item.color} text-white`}
-                      >
-                        {item.status}
-                      </Badge>
-                    </div>
-                  ))}
-                </div>
-              </CardContent>
-            </Card>
-          </div>
-
-          {/* Contact Form */}
-          <Card className="bg-card border-border">
-            <CardContent className="p-8">
-              <h3 className="text-2xl font-semibold mb-6 text-accent">
-                {t("contact.sendMessage")}
+            <motion.div variants={fadeUp} className="m3-card-elevated p-6 sm:p-8">
+              <h3 className="flex items-center gap-2 text-lg font-bold">
+                <Clock className="h-5 w-5 text-tertiary" />
+                {t("contact.availability")}
               </h3>
-              <form onSubmit={handleSubmit} className="space-y-6">
-                <div>
-                  <Label htmlFor="name">{t("contact.fullName")}</Label>
-                  <Input
+              <ul className="mt-4 divide-y divide-outline-variant">
+                {availability.map((item, index) => (
+                  <li key={index} className="flex items-center justify-between gap-3 py-3 text-sm">
+                    <span className="font-medium">{item.service}</span>
+                    <span className="inline-flex items-center gap-2 rounded-full bg-surface-container px-3 py-1 text-xs font-semibold">
+                      <span className={`h-2 w-2 rounded-full ${item.color}`} />
+                      {item.status}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </motion.div>
+          </Stagger>
+
+          <Reveal className="m3-card-elevated p-6 sm:p-8">
+            <h3 className="text-lg font-bold">{t("contact.sendMessage")}</h3>
+            <form onSubmit={handleSubmit} className="mt-6 space-y-4">
+              <div className="grid gap-4 sm:grid-cols-2">
+                <label className="relative block">
+                  <span className="pointer-events-none absolute left-4 top-2 text-xs font-medium text-on-surface-variant">
+                    {t("contact.fullName")}
+                  </span>
+                  <input
                     id="name"
                     value={formData.name}
                     onChange={(e) => handleInputChange("name", e.target.value)}
                     placeholder={t("contact.fullNamePlaceholder")}
                     required
-                    className="bg-slate border-border focus:border-accent"
+                    className="m3-field"
                   />
-                </div>
-                
-                <div>
-                  <Label htmlFor="email">{t("contact.email")}</Label>
-                  <Input
+                </label>
+                <label className="relative block">
+                  <span className="pointer-events-none absolute left-4 top-2 text-xs font-medium text-on-surface-variant">
+                    {t("contact.email")}
+                  </span>
+                  <input
                     id="email"
                     type="email"
                     value={formData.email}
                     onChange={(e) => handleInputChange("email", e.target.value)}
                     placeholder={t("contact.emailPlaceholder")}
                     required
-                    className="bg-slate border-border focus:border-accent"
+                    className="m3-field"
                   />
-                </div>
-                
-                <div>
-                  <Label htmlFor="subject">{t("contact.subject")}</Label>
-                  <Select 
-                    value={formData.subject} 
-                    onValueChange={(value) => handleInputChange("subject", value)}
-                  >
-                    <SelectTrigger className="bg-slate border-border focus:border-accent">
-                      <SelectValue placeholder={t("contact.selectSubject")} />
-                    </SelectTrigger>
-                    <SelectContent>
-                      {subjectOptions.map((option) => (
-                        <SelectItem key={option.value} value={option.value}>
-                          {pickLang(option.label, language)}
-                        </SelectItem>
-                      ))}
-                    </SelectContent>
-                  </Select>
-                </div>
-                
-                <div>
-                  <Label htmlFor="message">{t("contact.message")}</Label>
-                  <Textarea
-                    id="message"
-                    value={formData.message}
-                    onChange={(e) => handleInputChange("message", e.target.value)}
-                    placeholder={t("contact.messagePlaceholder")}
-                    rows={5}
-                    required
-                    className="bg-slate border-border focus:border-accent resize-none"
-                  />
-                </div>
-                
-                <Button 
-                  type="submit" 
-                  disabled={isSubmitting}
-                  className="w-full bg-accent text-accent-foreground hover:bg-accent/90 disabled:opacity-50"
-                >
-                  <Send className="mr-2 h-4 w-4" />
-                  {isSubmitting ? t("contact.sending") : t("contact.send")}
-                </Button>
-              </form>
-            </CardContent>
-          </Card>
+                </label>
+              </div>
+
+              <div className="relative">
+                <span className="pointer-events-none absolute left-4 top-2 z-10 text-xs font-medium text-on-surface-variant">
+                  {t("contact.subject")}
+                </span>
+                <Select value={formData.subject} onValueChange={(value) => handleInputChange("subject", value)}>
+                  <SelectTrigger className="m3-field h-auto min-h-[58px] items-end rounded-b-none rounded-t-2xl border-x-0 border-t-0 bg-surface-high px-4 pb-2 pt-6 text-base shadow-none focus:ring-0 focus:ring-offset-0 data-[placeholder]:text-on-surface-variant">
+                    <SelectValue placeholder={t("contact.selectSubject")} />
+                  </SelectTrigger>
+                  <SelectContent className="rounded-2xl border-0 bg-surface-high p-1 shadow-[var(--elevation-2)]">
+                    {subjectOptions.map((option) => (
+                      <SelectItem key={option.value} value={option.value} className="rounded-xl">
+                        {pickLang(option.label, language)}
+                      </SelectItem>
+                    ))}
+                  </SelectContent>
+                </Select>
+              </div>
+
+              <label className="relative block">
+                <span className="pointer-events-none absolute left-4 top-2 text-xs font-medium text-on-surface-variant">
+                  {t("contact.message")}
+                </span>
+                <textarea
+                  id="message"
+                  value={formData.message}
+                  onChange={(e) => handleInputChange("message", e.target.value)}
+                  placeholder={t("contact.messagePlaceholder")}
+                  rows={5}
+                  required
+                  className="m3-field resize-none"
+                />
+              </label>
+
+              <button type="submit" disabled={isSubmitting} className="m3-btn m3-btn-filled m3-btn-lg w-full disabled:opacity-50">
+                <Send className="h-[18px] w-[18px]" />
+                {isSubmitting ? t("contact.sending") : t("contact.send")}
+              </button>
+            </form>
+          </Reveal>
         </div>
 
-        {/* Download CV Section */}
-        <div className="mt-16 text-center">
-          <Card className="bg-card border-border inline-block">
-            <CardContent className="p-8">
-              <h3 className="text-xl font-semibold mb-4 text-accent">
-                {t("contact.downloadCV")}
-              </h3>
-              <p className="text-muted-foreground mb-6">
-                {t("contact.downloadCVDesc")}
-              </p>
-              <Button
-                className="bg-accent text-accent-foreground hover:bg-accent/90"
-                onClick={() => {
-                    if (cvData) {
-                        downloadCV(cvData, language, t);
-                    } else {
-                        console.log('CV data not ready yet');
-                    }
-                }}
+        {/* Download CV */}
+        <Reveal className="mt-5">
+          <div className="relative overflow-hidden rounded-[28px] bg-primary-container p-8 text-primary-container-foreground sm:p-10">
+            <div aria-hidden className="absolute -right-16 -top-16 h-56 w-56 rounded-full bg-[color-mix(in_oklab,var(--primary)_22%,transparent)]" />
+            <div aria-hidden className="absolute -bottom-20 right-24 h-40 w-40 rounded-full bg-[color-mix(in_oklab,var(--tertiary)_20%,transparent)]" />
+            <div className="relative flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-center">
+              <div>
+                <h3 className="text-2xl font-bold">{t("contact.downloadCV")}</h3>
+                <p className="mt-1 max-w-xl opacity-80">{t("contact.downloadCVDesc")}</p>
+              </div>
+              <button
+                className="m3-btn m3-btn-filled m3-btn-lg"
+                onClick={() => cvData && downloadCV(cvData, language, t)}
               >
-                <Download className="mr-2 h-4 w-4" />
+                <Download className="h-[18px] w-[18px]" />
                 {t("hero.downloadCV")}
-              </Button>
-            </CardContent>
-          </Card>
-        </div>
+              </button>
+            </div>
+          </div>
+        </Reveal>
       </div>
     </section>
   );
