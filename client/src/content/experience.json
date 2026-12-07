@@ -1,41 +1,5 @@
 [
   {
-    "id": "pacific-code-labs",
-    "company": { "es": "Pacific Code Labs", "en": "Pacific Code Labs" },
-    "iconName": "bot",
-    "current": true,
-    "roles": [
-      {
-        "title": { "es": "Ingeniero de Software", "en": "Software Engineer" },
-        "period": { "es": "Febrero 2026 - Actualidad", "en": "February 2026 - Present" },
-        "responsibilities": {
-          "es": "Desarrollo de APIs FastAPI y Express en Lambda para productos como Tsuru y Sóköl, con autenticación Cognito y contratos OpenAPI.\nCI/CD con GitHub Actions para publicar frontends en GitHub Pages y desplegar contenedores en AWS Lambda con ECR y OIDC, con pruebas y validación de migraciones de PostgreSQL.\nIntegré el agente de Sóköl en Azure AI Foundry con FastAPI en AWS Lambda y React/TypeScript. El backend valida las respuestas JSON con Pydantic, ejecuta acciones autorizadas y devuelve cinco tipos de respuesta que React renderiza según su estructura.",
-          "en": "Built FastAPI and Express APIs on Lambda for products such as Tsuru and Sóköl, with Cognito authentication and OpenAPI contracts.\nUsed GitHub Actions to publish frontends to GitHub Pages and deploy Docker images to AWS Lambda via ECR and OIDC, with tests and PostgreSQL migration checks.\nIntegrated Sóköl's Azure AI Foundry agent with FastAPI on AWS Lambda and React/TypeScript. The backend validates JSON responses with Pydantic, executes authorized actions, and returns five response types that React renders by type."
-        },
-        "achievements": {
-          "es": "Implementé un flujo de transcripción en Ujtö con cargas a S3, colas SQS y un worker de Whisper en Lambda con límite de concurrencia.\nConfiguré logs y métricas de API Gateway en CloudWatch y emisión de eventos de auditoría e incidentes para Sóköl.\nPasaron 9 de 9 casos de integración contra la Lambda de desarrollo de Sóköl, con comprobaciones de modos de respuesta y presentación de citas en español e inglés.\nIntegré agentes de código y MCP al flujo de desarrollo para gestionar tareas y registrar evidencia por repositorio.",
-          "en": "Implemented Ujtö's transcription pipeline using S3 uploads, SQS queues, and a Whisper worker on Lambda with a concurrency limit.\nConfigured API Gateway logs and metrics in CloudWatch and audit and incident events for Sóköl.\nPassed 9 of 9 integration cases against Sóköl's deployed development Lambda, covering response modes and citation handling in Spanish and English.\nIntegrated coding agents and MCP into development workflows to track tasks and record evidence across repositories."
-        },
-        "hideFromPdf": false
-      }
-    ],
-    "skills": [
-      "AWS Lambda",
-      "API Gateway",
-      "S3",
-      "SQS",
-      "CloudWatch",
-      "Cognito",
-      "CloudFormation",
-      "Docker",
-      "GitHub Actions",
-      "OIDC",
-      "Python",
-      "PostgreSQL",
-      "Azure AI Foundry"
-    ]
-  },
-  {
     "id": "interfaz",
     "company": { "es": "Interfaz", "en": "Interfaz" },
     "iconName": "code",
@@ -45,12 +9,12 @@
         "title": { "es": "Ingeniero de Software", "en": "Software Engineer" },
         "period": { "es": "Julio 2022 - Diciembre 2025", "en": "July 2022 - December 2025" },
         "responsibilities": {
-          "es": "Desde 2022 construí con el equipo la infraestructura en Amazon ECS y los microservicios en Java/Spring Boot. Lideré la migración de 17 servicios a Python en AWS Lambda, iniciada en septiembre de 2025, y di soporte tras el despliegue.\nDiseñé APIs REST en API Gateway y flujos asíncronos con SQS y EventBridge.",
-          "en": "Starting in 2022, I built the Amazon ECS infrastructure and Java/Spring Boot microservices with my team. I led the migration of 17 services to Python on AWS Lambda, starting in September 2025, and provided post-release support.\nDesigned REST APIs on API Gateway and asynchronous flows with SQS and EventBridge."
+          "es": "Desde 2022 construí con el equipo la infraestructura original en Amazon ECS y los microservicios en Java 17 con Spring Boot. Revisamos documentación técnica para planificar el desarrollo inicial y la migración.\nLideré la migración de 17 microservicios a Python en AWS Lambda desde septiembre de 2025. Coordiné la planificación, las entregas y el soporte tras el despliegue.\nDiseñé APIs REST con API Gateway y separé el tráfico HTTP del procesamiento asíncrono mediante dos funciones Lambda, con SQS y EventBridge.\nIntegré la facturación electrónica XML del Ministerio de Hacienda para varias empresas, con validación de documentos, códigos CABYS y exoneraciones.",
+          "en": "Starting in 2022, I built the original Amazon ECS infrastructure and Java 17/Spring Boot microservices with my team. We reviewed technical documentation to plan the initial build and the migration.\nLed the migration of 17 microservices to Python on AWS Lambda from September 2025, coordinating planning, delivery, and post-release support.\nDesigned REST APIs with API Gateway and used separate Lambda functions for HTTP traffic and asynchronous processing with SQS and EventBridge.\nIntegrated Costa Rica's XML e-invoicing system for multiple businesses, including document validation, CABYS product codes, and tax exemptions."
         },
         "achievements": {
-          "es": "Reduje entre 70 % y 80 % los costos de infraestructura con Lambda sobre ARM64. La caché en Redis redujo entre 40 % y 60 % la carga de la base de datos.\nRedacté una guía de estandarización que redujo entre 40 % y 50 % el tiempo de cada migración.\nIntegré la facturación electrónica XML del Ministerio de Hacienda de Costa Rica para múltiples empresas.",
-          "en": "Cut infrastructure costs by 70–80% using Lambda on ARM64. Redis caching reduced database load by 40–60%.\nWrote a standardization guide that shortened each migration by 40–50%.\nIntegrated Costa Rica’s Ministry of Finance XML e-invoicing system for multiple businesses."
+          "es": "Reduje entre 70 % y 80 % los costos de infraestructura con Lambda sobre ARM64. La caché en Redis redujo entre 40 % y 60 % la carga de la base de datos.\nRedacté la guía de estandarización que usó el equipo y que redujo entre 40 % y 50 % el tiempo de cada migración.\nMigré más de 170 DTOs a Pydantic y trasladé más de 211 reglas de validación al backend en Python.",
+          "en": "Cut infrastructure costs by 70–80% using Lambda on ARM64. Redis caching reduced database load by 40–60%.\nWrote the team's standardization guide, shortening each migration by 40–50%.\nPorted 170+ DTOs to Pydantic and moved 211+ validation rules to the Python backend."
         },
         "hideFromPdf": false
       }
@@ -68,6 +32,43 @@
     ]
   },
   {
+    "id": "pacific-code-labs",
+    "company": { "es": "Pacific Code Labs", "en": "Pacific Code Labs" },
+    "iconName": "bot",
+    "current": true,
+    "roles": [
+      {
+        "title": { "es": "Ingeniero de Software", "en": "Software Engineer" },
+        "period": { "es": "Febrero 2026 - Actualidad", "en": "February 2026 - Present" },
+        "responsibilities": {
+          "es": "Desarrollé APIs para Tsuru, una plataforma SaaS de punto de venta, facturación electrónica y tiendas de marca propia. El backend usa Express en Lambda y PostgreSQL, con autenticación Cognito y permisos por organización.\nCI/CD con GitHub Actions para publicar frontends en GitHub Pages y desplegar contenedores en AWS Lambda con ECR y OIDC, con pruebas y validación de migraciones de PostgreSQL.\nIntegré el agente de Sóköl en Azure AI Foundry con FastAPI en AWS Lambda y React/TypeScript. El backend valida las respuestas JSON con Pydantic, ejecuta acciones autorizadas y devuelve cinco tipos de respuesta que React renderiza según su estructura.",
+          "en": "Built APIs for Tsuru, a SaaS platform for point of sale, e-invoicing, and branded online stores. The backend uses Express on Lambda and PostgreSQL, with Cognito authentication and organization-scoped permissions.\nUsed GitHub Actions to publish frontends to GitHub Pages and deploy Docker images to AWS Lambda via ECR and OIDC, with tests and PostgreSQL migration checks.\nIntegrated Sóköl's Azure AI Foundry agent with FastAPI on AWS Lambda and React/TypeScript. The backend validates JSON responses with Pydantic, executes authorized actions, and returns five response types that React renders by type."
+        },
+        "achievements": {
+          "es": "Implementé un flujo de transcripción en Ujtö con cargas a S3, colas SQS y un worker de Whisper en Lambda con límite de concurrencia.\nConfiguré logs y métricas de API Gateway en CloudWatch y emisión de eventos de auditoría e incidentes para Sóköl.\nPubliqué el SDK de TypeScript de Tsuru que comparten las tiendas de marca propia. Centraliza el contrato de API y la firma SigV4 para visitantes.\nIntegré agentes de código y MCP al flujo de desarrollo para gestionar tareas y registrar evidencia por repositorio.",
+          "en": "Implemented Ujtö's transcription pipeline using S3 uploads, SQS queues, and a Whisper worker on Lambda with a concurrency limit.\nConfigured API Gateway logs and metrics in CloudWatch and audit and incident events for Sóköl.\nPublished Tsuru's TypeScript SDK, which centralizes the API contract and guest SigV4 signing for its branded storefronts.\nIntegrated coding agents and MCP into development workflows to track tasks and record evidence across repositories."
+        },
+        "hideFromPdf": false
+      }
+    ],
+    "skills": [
+      "AWS Lambda",
+      "API Gateway",
+      "S3",
+      "SQS",
+      "CloudWatch",
+      "Cognito",
+      "CloudFormation",
+      "Docker",
+      "GitHub Actions",
+      "OIDC",
+      "Python",
+      "PostgreSQL",
+      "TypeScript",
+      "Azure AI Foundry"
+    ]
+  },
+  {
     "id": "modas-laura",
     "company": { "es": "Modas Laura", "en": "Modas Laura" },
     "iconName": "globe",
@@ -77,12 +78,12 @@
         "title": { "es": "Desarrollador Web", "en": "Web Developer" },
         "period": { "es": "2021 - Actualidad", "en": "2021 - Present" },
         "responsibilities": {
-          "es": "Desarrollé un servicio de reportes en Python sobre AWS Lambda y mantuve la facturación electrónica.",
-          "en": "Built a Python reporting service on AWS Lambda and maintained the e-invoicing system."
+          "es": "Construí un servicio de reportes de cross-docking con Python, pandas y FastAPI sobre AWS Lambda, S3 y API Gateway para convertir datos de despacho en reportes de distribución por tienda.\nDesarrollé y mantuve el sistema de facturación electrónica. La versión inicial en PHP evolucionó a React y Python, con flujos de clientes, productos y comprobantes electrónicos.\nConstruí el sitio público con React y Vite, con componentes reutilizables y páginas prerenderizadas para acceso directo desde GitHub Pages.\nAutomaticé con GitHub Actions el despliegue del sitio a GitHub Pages, con validación de contenido y compilación en el pipeline.",
+          "en": "Built a cross-docking reporting service with Python, pandas, and FastAPI on AWS Lambda, S3, and API Gateway to turn shipment data into store-level distribution reports.\nBuilt and maintained the e-invoicing system, migrating the initial PHP implementation to React and Python for customer, product, and invoice workflows.\nBuilt the public site with React and Vite, using reusable components and prerendered pages that support direct navigation on GitHub Pages.\nAutomated website deployment to GitHub Pages through GitHub Actions, including content checks and builds."
         },
         "achievements": {
-          "es": "Reduje de 45 a 5 minutos la preparación de reportes de distribución mediante automatización.",
-          "en": "Automated distribution reporting, cutting preparation time from 45 minutes to 5."
+          "es": "Reduje de 45 a 5 minutos la preparación de reportes de distribución mediante automatización.\nIncorporé verificaciones de navegación y accesibilidad con Playwright, con cobertura de rutas, filtros y navegación móvil.",
+          "en": "Automated distribution reporting, cutting preparation time from 45 minutes to 5.\nAdded Playwright browser and accessibility checks covering routes, catalog filtering, and mobile navigation."
         },
         "hideFromPdf": false
       },
@@ -106,7 +107,13 @@
       "pandas",
       "AWS Lambda",
       "S3",
-      "API Gateway"
+      "API Gateway",
+      "React",
+      "Vite",
+      "PHP",
+      "GitHub Actions",
+      "GitHub Pages",
+      "Playwright"
     ]
   }
 ]

@@ -1,7 +1,7 @@
 {
   "description": {
-    "es": "Ingeniero de software con experiencia en AWS serverless y Azure AI Foundry. Con GitHub Actions publico frontends en GitHub Pages y despliego backends en AWS. Gestiono infraestructura con CloudFormation y scripts para desarrollo, staging y producción. Investigo y resuelvo incidencias con CloudWatch y tickets. En Interfaz construí con el equipo la plataforma en ECS y lideré la migración de 17 microservicios a Lambda, con ahorros de infraestructura del 70 % al 80 %.",
-    "en": "Software engineer experienced in AWS serverless and Azure AI Foundry. I use GitHub Actions to publish frontends to GitHub Pages and deploy backends to AWS. I manage infrastructure with CloudFormation and scripts for development, staging, and production. I use CloudWatch and tickets to investigate and resolve incidents. At Interfaz I helped build the ECS platform and led the migration of 17 microservices to Lambda, cutting infrastructure costs by 70–80%."
+    "es": "Ingeniero de software con experiencia en infraestructura AWS y microservicios. En Interfaz construí con el equipo la plataforma en ECS y lideré la migración de 17 servicios a Lambda, con ahorros de infraestructura del 70 % al 80 %. Gestiono infraestructura con CloudFormation y despliego con GitHub Actions en desarrollo, staging y producción. Atiendo incidencias con CloudWatch y tickets y construyo agentes con Azure AI Foundry.",
+    "en": "Software engineer with experience in AWS infrastructure and microservices. At Interfaz I helped build the ECS platform and led the migration of 17 services to Lambda, cutting infrastructure costs by 70–80%. I manage infrastructure with CloudFormation and use GitHub Actions to deploy to development, staging, and production. I handle incidents with CloudWatch and tickets and build agents with Azure AI Foundry."
   },
   "profileParagraphs": [
     {
