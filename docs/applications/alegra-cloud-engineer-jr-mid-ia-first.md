@@ -11,7 +11,7 @@
 
 ## Enfoque del CV
 
-Alegra busca a alguien que mantenga infraestructura AWS en producción, automatice CI/CD y use agentes de IA para reducir trabajo operativo. La experiencia más cercana es la migración de 17 microservicios de ECS a Lambda en Interfaz, con una reducción reportada del 70 % al 80 % en costos de infraestructura. Pacific Code Labs complementa ese caso con despliegues automatizados, observabilidad de APIs y la construcción del agente de Sóköl.
+Alegra busca a alguien que mantenga infraestructura AWS en producción, automatice CI/CD y use agentes de IA para reducir trabajo operativo. La experiencia más cercana es la migración de 17 microservicios de ECS a Lambda en Interfaz, con una reducción reportada del 70 % al 80 % en costos de infraestructura. El perfil también recoge la gestión de infraestructura con CloudFormation y scripts de despliegue para desarrollo, staging y producción, y la atención de incidencias con CloudWatch y tickets. Pacific Code Labs complementa esa experiencia con CI/CD, observabilidad de APIs y la construcción del agente de Sóköl.
 
 ## Requisitos y evidencia
 
@@ -20,9 +20,9 @@ Alegra busca a alguien que mantenga infraestructura AWS en producción, automati
 | Más de dos años operando infraestructura cloud | Interfaz, julio de 2022 a diciembre de 2025. El cargo registrado es Ingeniero de Software y la experiencia incluye diseño en AWS, coordinación de la migración y soporte posterior al despliegue. Pacific Code Labs aporta trabajo en AWS desde febrero de 2026. | Sólido en AWS. Conviene precisar cuánto del tiempo en Interfaz se dedicó a operación de infraestructura y qué responsabilidades operativas eran propias. |
 | AWS en producción, alta concurrencia, disponibilidad y escalado | Migración empresarial en Interfaz y servicios de Tsuru en producción. Ujtö tiene procesamiento asíncrono con SQS, colas de mensajes fallidos y un límite de concurrencia para el worker de Lambda. | Parcial. Faltan volúmenes de tráfico, SLO y ejemplos de alta disponibilidad con mediciones. |
 | AWS serverless y ECS | Interfaz migró servicios Java Spring Boot en ECS a Lambda en Python, con API Gateway para HTTP y SQS/EventBridge para procesamiento asíncrono. Ujtö añade S3 y Lambda. Sóköl emite eventos de auditoría e incidentes con SNS. | Sólido para la migración y servicios citados. Confirmar el alcance de administración directa de ECS y casos con EC2, Aurora o VPC. |
-| Observabilidad, alertas e incidentes | Sóköl configura logs y métricas de API Gateway en CloudWatch y emite eventos de auditoría e incidentes del backend. Interfaz aporta soporte después del despliegue. | Parcial. Faltan ejemplos verificables de alarmas, dashboards, Grafana y postmortems. |
+| Observabilidad, alertas e incidentes | En soporte AWS, José Pablo investigaba errores con CloudWatch, abría tickets y resolvía incidencias detectadas durante pruebas o reportadas por usuarios. Sóköl aporta configuración de logs y métricas de API Gateway y eventos de auditoría e incidentes. | Evidencia directa de diagnóstico y resolución con tickets. Las alarmas, los dashboards, Grafana y los postmortems siguen por confirmar. |
 | Red y seguridad cloud | Workflows con GitHub Actions/OIDC, roles IAM y autenticación Cognito. El SDK de Tsuru firma solicitudes de invitados con SigV4. | Parcial. Confirmar responsabilidad sobre topología VPC, gestión de secretos y cifrado en reposo y en tránsito. |
-| Terraform, GitHub Actions y Docker | El pipeline de Sóköl valida pruebas y migraciones, construye imágenes Docker, usa ECR y despliega en Lambda. Los stacks revisados usan CloudFormation y AWS SAM. | Sólido en CI/CD e infraestructura como código con CloudFormation/SAM. Terraform queda por confirmar. |
+| Terraform, GitHub Actions y Docker | José Pablo gestionó infraestructura con plantillas de CloudFormation y scripts para desarrollo, staging y producción. El pipeline de Sóköl valida pruebas y migraciones, construye imágenes Docker, usa ECR y despliega en Lambda. Los stacks revisados también usan AWS SAM. En entornos aprovisionados con Terraform, su participación descrita fue el soporte posterior al despliegue. | Experiencia directa en CI/CD e infraestructura como código con CloudFormation y AWS SAM. La autoría de configuraciones o módulos de Terraform queda por confirmar. |
 | APIs REST, microservicios, SQL y NoSQL | Interfaz y Pacific Code Labs aportan APIs, arquitectura por eventos, PostgreSQL y Redis. MySQL figura en el historial técnico. | Sólido para REST, microservicios y SQL. Faltan casos concretos de DynamoDB o MongoDB. |
 | Agentes de IA, harnesses o sistemas multiagente | Sóköl integra Azure AI Foundry, recuperación de información, validación Pydantic y pruebas de integración sobre Lambda. El asistente de programación para Telegram añade un ciclo de agente local, registro de herramientas, MCP, persistencia de sesiones y permisos. | Sólido en construcción de agentes. Falta un caso aplicado a revisión de Terraform, análisis de CloudWatch o automatización multiagente de operaciones cloud. |
 | Ahorro, estándares y autonomía de equipos | Interfaz documenta una reducción del 70 % al 80 % en costos de infraestructura y una guía que acortó entre 40 % y 50 % el tiempo de migración. | Sólido para optimización y estandarización. Confirmar alcance de capacitación y plataformas internas de autoservicio. |
@@ -32,13 +32,14 @@ Alegra busca a alguien que mantenga infraestructura AWS en producción, automati
 
 ## Puntos para confirmar antes de postular
 
-1. **Producción en AWS.** Precisar alcance de guardias, resolución de incidentes y operación directa de ECS. Si existe evidencia, identificar picos de tráfico, objetivos de disponibilidad y tiempos de recuperación.
-2. **Terraform y seguridad.** Identificar un repositorio y un cambio concreto de Terraform, además de ejemplos propios de VPC, secretos y cifrado.
-3. **Observabilidad e IA aplicada a operaciones.** Preparar un caso de diagnóstico con CloudWatch y explicar qué automatizó el agente, qué permisos tenía y cómo se validaban sus resultados.
+1. **Producción en AWS.** Queda por precisar el alcance de guardias y operación directa de ECS, además de picos de tráfico, objetivos de disponibilidad y tiempos de recuperación.
+2. **Terraform y seguridad.** La experiencia de aprovisionamiento descrita usa CloudFormation. Queda por precisar si hubo cambios propios en código Terraform y el alcance de VPC, secretos y cifrado.
+3. **Observabilidad e IA aplicada a operaciones.** El diagnóstico con CloudWatch y la resolución mediante tickets están confirmados. Quedan por confirmar los casos de automatización de este flujo con agentes.
 4. **Métricas y credenciales.** Tener a mano la línea base y el período de medición de los ahorros y verificar la vigencia de las credenciales AWS.
 
 ## Evidencia revisada
 
+- Confirmación de José Pablo sobre plantillas de CloudFormation, scripts para tres ambientes y atención de incidencias mediante CloudWatch y tickets.
 - El historial de Interfaz y Pacific Code Labs en `client/src/content/experience.json` y `client/src/content/simple-cv.json` de `dev`, junto con el mapeo de la rama Experian.
 - Sóköl: workflow de despliegue del backend, plantilla de API Gateway, módulo de observabilidad y reporte de la prueba de integración del 3 de octubre de 2026.
 - Ujtö: plantilla del worker de Lambda y definición de las colas de transcripción, incluidos los límites de concurrencia y las políticas de redirección de fallos.
@@ -50,7 +51,7 @@ Alegra busca a alguien que mantenga infraestructura AWS en producción, automati
 | Archivo | Cambio |
 | --- | --- |
 | `hero.json`, `translations/{es,en}.json` | Titular y descripción alineados con ingeniería cloud, CI/CD y agentes de IA. El titular también aparece en el PDF. |
-| `about.json`, `experience.json` | Resumen y experiencia bilingües centrados en migración a serverless, operación, despliegues y construcción de agentes. Se usa el título descriptivo Ingeniero de Software para Pacific Code Labs. |
+| `about.json`, `experience.json` | Resumen y experiencia bilingües centrados en migración a serverless, CloudFormation y despliegues por ambiente, atención de incidencias, y construcción de agentes. Se usa el título descriptivo Ingeniero de Software para Pacific Code Labs. |
 | `skills.json` | AWS e infraestructura, CI/CD, herramientas backend, bases de datos y agentes de IA en orden de relevancia. |
 | `projects.json` | Evidencia de arquitectura y ejecución en las fichas de Tsuru, Sóköl y Ujtö del portafolio. Estos casos también quedan resumidos en la experiencia del PDF. |
 | `certifications.json`, `education.json`, `training.json` | Año de obtención de las dos credenciales AWS visible en el PDF. Formación priorizada en el grado universitario, Linux y seguridad y arquitectura AWS. |
