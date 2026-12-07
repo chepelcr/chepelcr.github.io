@@ -57,14 +57,18 @@
       "en": "NFPA fire code with artificial intelligence"
     },
     "description": {
-      "es": "Asistente bilingüe que combina reglas NFPA con recuperación de información mediante Azure AI Foundry. Su API FastAPI corre en AWS Lambda, valida las respuestas con Pydantic y registra eventos de auditoría e incidentes.",
-      "en": "Bilingual assistant that combines NFPA rules with retrieval through Azure AI Foundry. Its FastAPI backend runs on AWS Lambda, validates responses with Pydantic, and records audit and incident events."
+      "es": "Asistente bilingüe de Pacific Code Labs para profesionales de protección contra incendios y diseño eléctrico. Ayuda a evaluar requisitos NFPA, crear proyectos y generar diagramas unifilares preliminares. Usa Azure AI Foundry y una API FastAPI en AWS Lambda que valida las respuestas con Pydantic.",
+      "en": "Bilingual assistant from Pacific Code Labs for fire-protection and electrical design professionals. It helps assess NFPA requirements, create projects, and generate preliminary single-line diagrams. It uses Azure AI Foundry and a FastAPI backend on AWS Lambda that validates responses with Pydantic."
     },
     "type": "AI Product",
     "image": "/media/brands/sokol.svg",
     "brandColor": "#b83b19",
     "technologies": ["Azure AI Foundry", "FastAPI", "Pydantic", "AWS Lambda", "API Gateway", "CloudWatch", "Cognito", "Docker", "GitHub Actions"],
     "features": [
+      {
+        "es": "Evaluación de requisitos NFPA, creación de proyectos y generación de diagramas unifilares preliminares",
+        "en": "NFPA requirements assessment, project creation, and preliminary single-line diagrams"
+      },
       {
         "es": "Demo pública de IA con límite de evaluaciones por visitante",
         "en": "Public AI demo with per-visitor evaluation limits"
