@@ -1,28 +1,28 @@
 {
   "siteUrl": "https://jcampos.dev",
   "defaultTitle": {
-    "es": "José Pablo Campos Solano - Ingeniero de Software | Full-stack, AWS y desarrollo con IA",
-    "en": "José Pablo Campos Solano - Software Engineer | Full-stack, AWS & AI-assisted development"
+    "es": "José Pablo Campos Solano - Ingeniero de Software Cloud | AWS, CI/CD y agentes de IA",
+    "en": "José Pablo Campos Solano - Cloud Software Engineer | AWS, CI/CD and AI agents"
   },
   "defaultDescription": {
-    "es": "Arquitecto de Soluciones especializado en Java Spring Boot, Python, AWS y microservicios. Certificado AWS Solutions Architect con experiencia en sistemas ERP y APIs REST en Costa Rica.",
-    "en": "Solutions Architect specialized in Java Spring Boot, Python, AWS and microservices. AWS Certified Solutions Architect with experience in ERP systems and REST APIs in Costa Rica."
+    "es": "Ingeniero de software en Costa Rica con experiencia en microservicios sobre AWS, CI/CD, APIs REST y agentes de IA.",
+    "en": "Software engineer in Costa Rica experienced in AWS microservices, CI/CD, REST APIs, and AI agents."
   },
   "ogImage": "/profile-photo.png",
   "keywords": {
-    "es": "arquitecto de soluciones, solutions architect, java spring boot, python, aws certified, costa rica, microservicios, api rest, mysql, postgresql, sistemas erp",
-    "en": "solutions architect, java spring boot, python, aws certified, costa rica, microservices, rest api, mysql, postgresql, erp systems"
+    "es": "ingeniería cloud, aws, serverless, lambda, ecs, github actions, cloudformation, microservicios, agentes de ia, costa rica",
+    "en": "cloud engineering, aws, serverless, lambda, ecs, github actions, cloudformation, microservices, ai agents, costa rica"
   },
   "twitterHandle": "",
   "routes": {
     "home": {
       "title": {
-        "es": "José Pablo Campos Solano - Ingeniero de Software | Full-stack, AWS y desarrollo con IA",
-        "en": "José Pablo Campos Solano - Software Engineer | Full-stack, AWS & AI-assisted development"
+        "es": "José Pablo Campos Solano - Ingeniero de Software Cloud | AWS, CI/CD y agentes de IA",
+        "en": "José Pablo Campos Solano - Cloud Software Engineer | AWS, CI/CD and AI agents"
       },
       "description": {
-        "es": "Arquitecto de Soluciones especializado en Java Spring Boot, Python, AWS y microservicios. AWS Certified Solutions Architect con experiencia en sistemas ERP.",
-        "en": "Solutions Architect specialized in Java Spring Boot, Python, AWS and microservices. AWS Certified Solutions Architect with experience in ERP systems."
+        "es": "Ingeniero de software en Costa Rica con experiencia en microservicios sobre AWS, CI/CD, APIs REST y agentes de IA.",
+        "en": "Software engineer in Costa Rica experienced in AWS microservices, CI/CD, REST APIs, and AI agents."
       }
     },
     "projects": {

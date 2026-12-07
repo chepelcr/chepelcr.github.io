@@ -4,16 +4,16 @@
     "en": "Hello! I'm"
   },
   "title": {
-    "es": "Ingeniero de Software",
-    "en": "Software Engineer"
+    "es": "Ingeniero de Software Cloud",
+    "en": "Cloud Software Engineer"
   },
   "subtitle": {
-    "es": "Full-stack · AWS · Desarrollo asistido por IA",
-    "en": "Full-stack · AWS · AI-assisted development"
+    "es": "AWS serverless · CI/CD · Agentes de IA",
+    "en": "AWS serverless · CI/CD · AI agents"
   },
   "description": {
-    "es": "Construyo y opero productos web de punta a punta —plataformas multi-tenant, APIs serverless en AWS, SDKs y design systems— dirigiendo agentes de IA como método principal de implementación.",
-    "en": "I build and run web products end to end —multi-tenant platforms, serverless APIs on AWS, SDKs and design systems— directing AI coding agents as my primary implementation method."
+    "es": "Diseño microservicios en AWS, automatizo despliegues con GitHub Actions y construyo agentes de IA integrados a aplicaciones y flujos de desarrollo.",
+    "en": "I design microservices on AWS, automate deployments with GitHub Actions, and build AI agents for applications and development workflows."
   },
   "photo": "/media/profile.webp",
   "ctaContactIcon": "mail",

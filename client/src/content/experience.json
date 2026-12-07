@@ -6,41 +6,33 @@
     "current": true,
     "roles": [
       {
-        "title": { "es": "Fundador e Ingeniero de Software", "en": "Founder & Software Engineer" },
-        "period": { "es": "Febrero 2026 - Actual", "en": "February 2026 - Current" },
+        "title": { "es": "Ingeniero de Software", "en": "Software Engineer" },
+        "period": { "es": "Febrero 2026 - Actualidad", "en": "February 2026 - Present" },
         "responsibilities": {
-          "es": "Desarrollo de punta a punta y soporte en producción de un portafolio de productos (Tsuru, Sóköl, Ditsö, Ujtö, La Ruta del Churchill) y de sitios para clientes, usando agentes de IA (Claude Code) como método principal de implementación.\nDescomposición de funcionalidades en tareas que un agente puede construir de forma confiable, con specs, reglas por repositorio (CLAUDE.md / AGENTS.md) y un roadmap con evidencia por tarea gestionado vía MCP.\nArquitectura de ecosistemas multi-repo: frontends, backends FastAPI/Express en Lambda, pools de Cognito por aplicación y contratos OpenAPI como fuente de verdad.\nPipelines de CI/CD en GitHub Actions (OIDC hacia AWS SSM, GitHub Pages, publicación de paquetes) con verificaciones automáticas de i18n, texto sin hardcodear, tipos y contenido del bundle.",
-          "en": "End-to-end development and production support of a product portfolio (Tsuru, Sóköl, Ditsö, Ujtö, La Ruta del Churchill) and client sites, using AI coding agents (Claude Code) as the primary implementation method.\nDecomposed features into tasks an agent can build reliably, with specs, per-repository rules (CLAUDE.md / AGENTS.md) and an evidence-backed roadmap managed through MCP.\nMulti-repo ecosystem architecture: frontends, FastAPI/Express backends on Lambda, one Cognito pool per application and OpenAPI contracts as the source of truth.\nCI/CD on GitHub Actions (OIDC to AWS SSM, GitHub Pages, package publishing) with automated i18n, hard-coded-text, type and bundle-content checks."
+          "es": "Desarrollo de APIs FastAPI y Express en Lambda para productos como Tsuru y Sóköl, con autenticación Cognito y contratos OpenAPI.\nAutomatización de pruebas, validación de migraciones de PostgreSQL y despliegue de imágenes Docker a Lambda mediante GitHub Actions, ECR y OIDC.\nConstrucción del agente bilingüe de Sóköl con Azure AI Foundry, recuperación de información y respuestas validadas con Pydantic.",
+          "en": "Built FastAPI and Express APIs on Lambda for products such as Tsuru and Sóköl, with Cognito authentication and OpenAPI contracts.\nAutomated tests, PostgreSQL migration checks, and Docker image deployments to Lambda using GitHub Actions, ECR, and OIDC.\nBuilt Sóköl’s bilingual agent using Azure AI Foundry, retrieval, and Pydantic response validation."
         },
         "achievements": {
-          "es": "Publiqué un SDK TypeScript (@chepelcr/tsuru-storefront-sdk, v2.2) que concentra el contrato de API, la firma SigV4 de invitados y la lógica demo/producción para una familia de storefronts white-label: una corrección pasa a ser un cambio de versión, no un barrido por cada repositorio.\nMantengo design systems versionados (tokens, componentes React accesibles, preset de Tailwind, runtime de i18n) que consumen tres aplicaciones por tag de Git o GitHub Packages, con releases semánticos.\nSeguridad práctica: Cognito (user pool + identity pool de invitados), RBAC jerárquico desplegado de modo log a enforce, verificación de que el bundle público no lleve configuración sensible, renderizado de rich text a nodos React (sin HTML) para evitar XSS y límites de uso por visitante en la demo pública de IA.\nCobertura de pruebas generada con IA y revisada a mano: Vitest + Testing Library, 44 suites de pruebas unitarias en Python y 27 smoke tests en Node en La Ruta del Churchill.",
-          "en": "Published a TypeScript SDK (@chepelcr/tsuru-storefront-sdk, v2.2) that owns the API contract, guest SigV4 signing and demo-vs-live logic for a family of white-label storefronts: a fix is a version bump, not a sweep across every repository.\nMaintain versioned design systems (tokens, accessible React components, Tailwind preset, i18n runtime) consumed by three applications through Git tags or GitHub Packages, with semantic releases.\nPractical security: Cognito (user pool + guest identity pool), hierarchical RBAC rolled out from log to enforce mode, checks that the public bundle carries no sensitive config, rich text rendered to React nodes (no HTML) to prevent XSS, and per-visitor limits on the public AI demo.\nAI-generated, hand-reviewed test coverage: Vitest + Testing Library, 44 Python unit-test suites and 27 Node smoke tests in La Ruta del Churchill."
+          "es": "Implementé un flujo de transcripción en Ujtö con cargas a S3, colas SQS y un worker de Whisper en Lambda con límite de concurrencia.\nConfiguré logs y métricas de API Gateway en CloudWatch y emisión de eventos de auditoría e incidentes para Sóköl.\nValidé nueve casos de integración contra Sóköl desplegado en Lambda, con pruebas de respuestas bilingües, modos del agente y citas.\nIntegré agentes de código y MCP al flujo de desarrollo para gestionar tareas y registrar evidencia por repositorio.",
+          "en": "Implemented Ujtö's transcription pipeline using S3 uploads, SQS queues, and a Whisper worker on Lambda with a concurrency limit.\nConfigured API Gateway logs and metrics in CloudWatch and audit and incident events for Sóköl.\nValidated nine integration cases against Sóköl on Lambda, covering bilingual responses, agent modes, and citations.\nIntegrated coding agents and MCP into development workflows to track tasks and record evidence across repositories."
         },
         "hideFromPdf": false
       }
     ],
     "skills": [
-      "React",
-      "TypeScript",
-      "Node.js",
-      "Express",
-      "Vite",
-      "Tailwind CSS",
-      "Claude Code",
-      "MCP",
-      "AI agents",
-      "Python",
-      "FastAPI",
       "AWS Lambda",
       "API Gateway",
+      "S3",
+      "SQS",
+      "CloudWatch",
       "Cognito",
-      "SigV4",
-      "Drizzle ORM",
-      "PostgreSQL",
-      "Vitest",
+      "CloudFormation",
+      "Docker",
       "GitHub Actions",
-      "Design Systems",
-      "SDKs"
+      "OIDC",
+      "Python",
+      "PostgreSQL",
+      "Azure AI Foundry"
     ]
   },
   {
@@ -53,41 +45,26 @@
         "title": { "es": "Ingeniero de Software", "en": "Software Engineer" },
         "period": { "es": "Julio 2022 - Diciembre 2025", "en": "July 2022 - December 2025" },
         "responsibilities": {
-          "es": "Análisis, diseño e implementación de microservicios, APIs y servicios serverless en AWS (Lambda, SQS, EventBridge, SES, S3, API Gateway).\nLiderazgo en la migración empresarial de 17 microservicios desde Java Spring Boot (ECS) a arquitectura serverless en Python (AWS Lambda), transformando 2,142 archivos Java con más de 1.2M líneas de código.\nImplementación de arquitectura dirigida por eventos con SQS, EventBridge y patrón dual Lambda (HTTP + procesamiento asíncrono).",
-          "en": "Analysis, design and implementation of microservices, APIs and serverless services on AWS (Lambda, SQS, EventBridge, SES, S3, API Gateway).\nLeadership in the enterprise migration of 17 microservices from Java Spring Boot (ECS) to serverless architecture in Python (AWS Lambda), transforming 2,142 Java files with over 1.2M lines of code.\nImplementation of event-driven architecture with SQS, EventBridge and a dual-Lambda pattern (HTTP + asynchronous processing)."
+          "es": "Liderazgo de la migración de 17 microservicios de Java Spring Boot en Amazon ECS a Python en AWS Lambda, con soporte posterior al despliegue.\nDiseño de APIs REST en API Gateway y procesamiento asíncrono con Lambda, SQS y EventBridge para servicios de facturación electrónica.",
+          "en": "Led the migration of 17 microservices from Java Spring Boot on Amazon ECS to Python on AWS Lambda and provided post-release support.\nDesigned REST APIs on API Gateway and asynchronous processing with Lambda, SQS, and EventBridge for e-invoicing services."
         },
         "achievements": {
-          "es": "Integración completa con el sistema de facturación electrónica XML del Ministerio de Hacienda: personas, exoneraciones, códigos CABYS, tipo de cambio, histórico y validación de documentos para múltiples empresas.\nTransformación de 170+ DTOs con Pydantic, 33+ mapeadores complejos y 211+ reglas de validación; optimización de costos 70-80% mediante arquitectura serverless y ARM64, con Redis caching reduciendo carga de base de datos 40-60%.",
-          "en": "Full integration with the Ministerio de Hacienda XML electronic invoicing system: persons, exemptions, CABYS codes, exchange rate, historical records, and document validation across multiple companies.\nTransformation of 170+ DTOs with Pydantic, 33+ complex mappers, and 211+ validation rules; 70-80% cost optimization via serverless architecture and ARM64, with Redis caching reducing database load by 40-60%."
+          "es": "Reduje entre 70 % y 80 % los costos de infraestructura con Lambda sobre ARM64. La caché en Redis redujo entre 40 % y 60 % la carga de la base de datos.\nRedacté una guía de estandarización que redujo entre 40 % y 50 % el tiempo de cada migración.\nIntegré la facturación electrónica XML del Ministerio de Hacienda de Costa Rica para múltiples empresas.",
+          "en": "Cut infrastructure costs by 70–80% using Lambda on ARM64. Redis caching reduced database load by 40–60%.\nWrote a standardization guide that shortened each migration by 40–50%.\nIntegrated Costa Rica’s Ministry of Finance XML e-invoicing system for multiple businesses."
         },
         "hideFromPdf": false
       }
     ],
     "skills": [
-      "Python 3.12",
-      "Java 17",
-      "Spring Boot",
+      "Amazon ECS",
       "AWS Lambda",
-      "CloudFormation",
-      "SAM",
-      "SQLAlchemy",
-      "Pydantic",
-      "PostgreSQL",
-      "Redis",
+      "API Gateway",
       "SQS",
       "EventBridge",
+      "CloudFormation",
+      "AWS SAM",
       "Docker",
-      "CI/CD",
-      "Microservices",
-      "FastAPI",
-      "Node.js",
-      "API Gateway",
-      "ECR",
-      "ECS",
-      "RDS",
-      "S3",
-      "SES",
-      "SNS"
+      "Redis"
     ]
   },
   {
@@ -97,15 +74,15 @@
     "current": true,
     "roles": [
       {
-        "title": { "es": "Web Developer", "en": "Web Developer" },
-        "period": { "es": "2021 - Actual", "en": "2021 - Current" },
+        "title": { "es": "Desarrollador Web", "en": "Web Developer" },
+        "period": { "es": "2021 - Actualidad", "en": "2021 - Present" },
         "responsibilities": {
-          "es": "Diseño e implementación de un servicio de procesamiento de reportes de crossdocking en Python, construido sobre AWS Lambda, S3, API Gateway, FastAPI y pandas.\nDesarrollo de sistema de facturación electrónica inicialmente con PHP y posteriormente migrado a React y Python.",
-          "en": "Design and implementation of a Python crossdocking report processing service built on AWS Lambda, S3, API Gateway, FastAPI, and pandas.\nDevelopment of electronic invoicing system initially with PHP and later migrated to React and Python."
+          "es": "Desarrollé un servicio de reportes en Python sobre AWS Lambda y mantuve la facturación electrónica.",
+          "en": "Built a Python reporting service on AWS Lambda and maintained the e-invoicing system."
         },
         "achievements": {
-          "es": "Gestión integral de clientes, productos y facturación electrónica cumpliendo con normativas del Ministerio de Hacienda.\nImplementación de arquitectura moderna con frontend React y backend Node.js para mejorar la experiencia de usuario y escalabilidad del sistema.\nReducción de los errores humanos y tiempo invertido en la generación de reportes de entrega.",
-          "en": "Comprehensive management of clients, products, and electronic invoicing in compliance with Ministry of Finance regulations.\nImplementation of modern architecture with React frontend and Node.js backend to improve user experience and system scalability.\nReduction of human errors and time spent generating delivery reports."
+          "es": "Reduje de 45 a 5 minutos la preparación de reportes de distribución mediante automatización.",
+          "en": "Automated distribution reporting, cutting preparation time from 45 minutes to 5."
         },
         "hideFromPdf": false
       },
@@ -124,16 +101,12 @@
       }
     ],
     "skills": [
-      "PHP",
-      "React",
-      "Node.js",
       "Python",
       "FastAPI",
       "pandas",
       "AWS Lambda",
-      "AWS S3",
-      "API Gateway",
-      "wkhtmltopdf"
+      "S3",
+      "API Gateway"
     ]
   }
 ]

@@ -13,9 +13,9 @@
   "theme.system": "System",
 
   "hero.greeting": "Hello! I'm",
-  "hero.title": "Software Engineer",
-  "hero.subtitle": "Full-stack · AWS · AI-assisted development",
-  "hero.description": "I build and run web products end to end —multi-tenant platforms, serverless APIs on AWS, SDKs and design systems— directing AI coding agents as my primary implementation method.",
+  "hero.title": "Cloud Software Engineer",
+  "hero.subtitle": "AWS serverless · CI/CD · AI agents",
+  "hero.description": "I design microservices on AWS, automate deployments with GitHub Actions, and build AI agents for applications and development workflows.",
   "hero.photoAlt": "Professional Profile",
   "hero.contactMe": "Contact Me",
   "hero.downloadCV": "Download CV",

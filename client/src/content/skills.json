@@ -14,7 +14,7 @@
       "key": "cloud",
       "iconName": "cloud",
       "items": [
-        { "name": "AWS Infrastructure", "levelToken": "certified", "emoji": "☁️" },
+        { "name": "AWS Infrastructure", "levelToken": "advanced", "emoji": "☁️" },
         { "name": "Microservices Architecture", "levelToken": "expert", "emoji": "🏗️" },
         { "name": "Serverless Programming", "levelToken": "advanced", "emoji": "⚡" },
         { "name": "Docker & Container", "levelToken": "advanced", "emoji": "🐳" }
@@ -49,12 +49,12 @@
   ],
   "pdf": {
     "groups": [
-      { "labelKey": "cv.skills.programming", "items": ["Python", "TypeScript", "JavaScript", "Java", "PHP"] },
-      { "labelKey": "cv.skills.frameworks", "items": ["React", "Node.js", "Express", "FastAPI", "Spring Boot", "Vite", "Tailwind CSS"] },
-      { "labelKey": "cv.skills.cloud", "items": ["AWS Lambda", "API Gateway", "Cognito", "CloudFormation", "SAM", "S3", "SQS", "EventBridge", "Docker"] },
-      { "labelKey": "cv.skills.databases", "items": ["PostgreSQL", "Drizzle ORM", "MySQL", "Redis", "Oracle"] },
-      { "labelKey": "cv.skills.tools", "items": ["Git", "GitHub Actions", "CI/CD", "CodePipeline", "Vitest", "Playwright", "Linux"] },
-      { "labelKey": "cv.skills.ai", "items": ["Claude Code", "AI coding agents", "MCP", "Azure AI Foundry", "Amazon Q", "pandas"] }
+      { "labelKey": "cv.skills.cloud", "items": ["AWS Lambda", "API Gateway", "ECS", "SQS", "SNS", "S3", "EventBridge", "Cognito", "IAM", "CloudWatch"] },
+      { "labelKey": "cv.skills.tools", "items": ["CI/CD", "GitHub Actions", "CloudFormation", "AWS SAM", "Docker", "ECR", "OIDC"] },
+      { "labelKey": "cv.skills.programming", "items": ["Python", "Java", "TypeScript", "SQL"] },
+      { "labelKey": "cv.skills.frameworks", "items": ["FastAPI", "Spring Boot", "Express", "OpenAPI"] },
+      { "labelKey": "cv.skills.databases", "items": ["PostgreSQL", "MySQL", "Redis"] },
+      { "labelKey": "cv.skills.ai", "items": ["Azure AI Foundry", "RAG", "Claude Code", "MCP", "Whisper"] }
     ]
   }
 }

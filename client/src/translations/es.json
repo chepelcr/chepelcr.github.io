@@ -13,9 +13,9 @@
   "theme.system": "Sistema",
 
   "hero.greeting": "¡Hola! Soy",
-  "hero.title": "Ingeniero de Software",
-  "hero.subtitle": "Full-stack · AWS · Desarrollo asistido por IA",
-  "hero.description": "Construyo y opero productos web de punta a punta —plataformas multi-tenant, APIs serverless en AWS, SDKs y design systems— dirigiendo agentes de IA como método principal de implementación.",
+  "hero.title": "Ingeniero de Software Cloud",
+  "hero.subtitle": "AWS serverless · CI/CD · Agentes de IA",
+  "hero.description": "Diseño microservicios en AWS, automatizo despliegues con GitHub Actions y construyo agentes de IA integrados a aplicaciones y flujos de desarrollo.",
   "hero.photoAlt": "Perfil Profesional",
   "hero.contactMe": "Contáctame",
   "hero.downloadCV": "Descargar CV",

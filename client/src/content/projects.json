@@ -7,8 +7,8 @@
       "en": "A platform for the social and solidarity economy"
     },
     "description": {
-      "es": "Tsuru es el nombre bribri del cacao: la moneda sagrada de la cosmovisión bribri, una riqueza que se cultiva, se comparte y se devuelve en comunidad. Con ese espíritu nace Tsuru, una plataforma para que organizaciones comunitarias y pequeños negocios vendan con su propia marca: punto de venta con facturación electrónica, tiendas en línea white-label con el dominio, logo y tema de cada organización, y ferias virtuales en desarrollo.",
-      "en": "Tsuru is the Bribri name for cacao: the sacred currency of the Bribri worldview, a wealth that is grown, shared and repaid in community. Tsuru was born in that spirit, as a platform that lets community organizations and small businesses sell under their own brand: point of sale with electronic invoicing, white-label online stores carrying each organization's domain, logo and theme, and virtual fairs in development."
+      "es": "Plataforma SaaS de punto de venta y facturación electrónica para organizaciones comunitarias y pequeños negocios. El backend usa Express en AWS Lambda y PostgreSQL, con permisos por organización y autenticación mediante Cognito.",
+      "en": "SaaS point-of-sale and e-invoicing platform for community organizations and small businesses. The backend uses Express on AWS Lambda and PostgreSQL, with per-organization permissions and Cognito authentication."
     },
     "type": "SaaS Platform",
     "image": "/media/brands/tsuru.webp",
@@ -57,13 +57,13 @@
       "en": "NFPA fire code with artificial intelligence"
     },
     "description": {
-      "es": "Producto en producción para ingenieros de protección contra incendios: un filtro determinista de reglas NFPA combinado con un agente de IA (Azure AI Foundry). Landing, app y consola separadas que comparten un design system versionado.",
-      "en": "Production product for fire-protection engineers: a deterministic NFPA rule filter combined with an AI agent (Azure AI Foundry). Separate landing, app and admin console sharing a versioned design system."
+      "es": "Asistente bilingüe que combina reglas NFPA con recuperación de información mediante Azure AI Foundry. Su API FastAPI corre en AWS Lambda, valida las respuestas con Pydantic y registra eventos de auditoría e incidentes.",
+      "en": "Bilingual assistant that combines NFPA rules with retrieval through Azure AI Foundry. Its FastAPI backend runs on AWS Lambda, validates responses with Pydantic, and records audit and incident events."
     },
     "type": "AI Product",
     "image": "/media/brands/sokol.svg",
     "brandColor": "#b83b19",
-    "technologies": ["React", "TypeScript", "Vite", "Tailwind CSS", "Vitest", "Azure AI Foundry", "FastAPI", "Cognito"],
+    "technologies": ["Azure AI Foundry", "FastAPI", "Pydantic", "AWS Lambda", "API Gateway", "CloudWatch", "Cognito", "Docker", "GitHub Actions"],
     "features": [
       {
         "es": "Demo pública de IA con límite de evaluaciones por visitante",
@@ -130,14 +130,14 @@
     "title": { "es": "Ujtö̀", "en": "Ujtö̀" },
     "tagline": { "es": "Del video a la palabra", "en": "From video to word" },
     "description": {
-      "es": "Ujtö̀ significa «palabra» —y también «idioma»— en bribri. Convierte videos y audios en transcripciones precisas con marcas de tiempo usando el modelo de código abierto Whisper. Incluye landing, app web y una app de escritorio para macOS, Windows y Linux que descarga el audio de un enlace de YouTube desde la computadora del usuario.",
-      "en": "Ujtö̀ means “word” —and also “language”— in Bribri. It turns videos and audio into accurate, timestamped transcripts with the open-source Whisper model. It ships a landing, a web app and a desktop app for macOS, Windows and Linux that downloads a YouTube link's audio from the user's own computer."
+      "es": "Plataforma de transcripción asíncrona de audio y video. Las cargas van directo a S3 con URLs prefirmadas, SQS encola las solicitudes y un worker de Whisper en un contenedor Lambda devuelve transcripciones con marcas de tiempo.",
+      "en": "Asynchronous audio and video transcription platform. Clients upload directly to S3 using presigned URLs, SQS queues requests, and a containerized Whisper worker on Lambda returns timestamped transcripts."
     },
     "type": "AI Product",
     "image": "/media/brands/ujto.webp",
     "logoDark": "/media/brands/ujto-white.webp",
     "brandColor": "#0a4f4f",
-    "technologies": ["React", "TypeScript", "Whisper", "AWS Lambda", "S3", "Cognito", "Python", "pywebview"],
+    "technologies": ["AWS Lambda", "S3", "SQS", "CloudFormation", "Docker", "Python", "Whisper"],
     "features": [
       { "es": "Transcripción con Whisper y marcas de tiempo", "en": "Whisper transcription with timestamps" },
       { "es": "Subida directa a S3 con URLs prefirmadas", "en": "Direct-to-S3 uploads with presigned URLs" },

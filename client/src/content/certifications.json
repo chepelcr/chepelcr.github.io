@@ -1,7 +1,7 @@
 [
   {
     "id": "aws-saa",
-    "name": "AWS Certified Solutions Architect",
+    "name": "AWS Certified Solutions Architect - Associate (2023)",
     "provider": "AWS",
     "badge": "AWS",
     "date": "13-04-2023",
@@ -13,7 +13,7 @@
   },
   {
     "id": "aws-cp",
-    "name": "AWS Certified Cloud Practitioner",
+    "name": "AWS Certified Cloud Practitioner (2023)",
     "provider": "AWS",
     "badge": "AWS",
     "date": "16-02-2023",

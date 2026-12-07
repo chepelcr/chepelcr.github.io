@@ -1,16 +1,16 @@
 {
   "description": {
-    "es": "Ingeniero de software con más de 5 años construyendo back-ends, plataformas en la nube y productos web, con fuerte foco en facturación electrónica y cumplimiento tributario. En Interfaz lideré la migración de 17 microservicios de Java a Python serverless, con un ahorro de 70-80% en infraestructura. Desde febrero de 2026, en Pacific Code Labs, construyo y opero mis propios productos —Tsuru, Sóköl, Ditsö, Ujtö y La Ruta del Churchill— dirigiendo agentes de IA (Claude Code) como método principal de implementación: escribo las specs y reglas que los guían y reviso lo que producen. Trabajo con Python (FastAPI), TypeScript (React, Node.js) y AWS.",
-    "en": "Software engineer with 5+ years building back-ends, cloud platforms and web products, with a strong focus on electronic invoicing and tax compliance. At Interfaz I led the migration of 17 microservices from Java to Python serverless, cutting infrastructure costs by 70-80%. Since February 2026, at Pacific Code Labs, I build and run my own products —Tsuru, Sóköl, Ditsö, Ujtö and La Ruta del Churchill— directing AI coding agents (Claude Code) as my primary implementation method: I write the specs and rules that steer them and review what they produce. I work with Python (FastAPI), TypeScript (React, Node.js) and AWS."
+    "es": "Ingeniero de software especializado en AWS serverless, microservicios y automatización. En Interfaz lideré el paso de 17 servicios de Amazon ECS a AWS Lambda y reduje entre 70 % y 80 % los costos de infraestructura. En Pacific Code Labs automatizo despliegues con GitHub Actions, mantengo servicios para productos como Tsuru y construyo agentes de IA integrados a aplicaciones y flujos de desarrollo.",
+    "en": "Software engineer specializing in AWS serverless, microservices, and automation. At Interfaz I led the move of 17 services from Amazon ECS to AWS Lambda, cutting infrastructure costs by 70–80%. At Pacific Code Labs I automate deployments with GitHub Actions, maintain services for products such as Tsuru, and build AI agents for applications and development workflows."
   },
   "profileParagraphs": [
     {
-      "es": "Ingeniero de software full-stack con experiencia en arquitectura cloud en AWS y Microsoft Azure, y en desarrollo dirigido por agentes de IA.",
-      "en": "Full-stack software engineer with experience in cloud architecture on AWS and Microsoft Azure, and in AI-agent-directed development."
+      "es": "Diseño APIs REST y servicios en AWS que combinan solicitudes HTTP y procesamiento asíncrono. Automatizo infraestructura con CloudFormation y AWS SAM.",
+      "en": "I design REST APIs and AWS services that combine HTTP requests with asynchronous processing. I automate infrastructure with CloudFormation and AWS SAM."
     },
     {
-      "es": "Actualmente opero Tsuru (POS, facturación electrónica y storefronts white-label) y Sóköl (asistente de normativa NFPA con IA), y construyo Ditsö, una plataforma para talleres automotrices.",
-      "en": "I currently run Tsuru (POS, e-invoicing and white-label storefronts) and Sóköl (AI NFPA fire-code assistant), and I am building Ditsö, a platform for auto repair shops."
+      "es": "En Tsuru mantengo servicios para facturación electrónica. En Sóköl conecto un agente de Azure AI Foundry con APIs FastAPI, y en Ujtö uso S3, SQS y Lambda para procesar transcripciones con Whisper.",
+      "en": "I maintain e-invoicing services for Tsuru. In Sóköl I connect an Azure AI Foundry agent to FastAPI services, and in Ujtö I use S3, SQS, and Lambda to process Whisper transcriptions."
     },
     {
       "es": "He participado en comunidades de software de código abierto como Firefox y Drupal Camp y asisto activamente a eventos de tecnología. Me apasiona construir soluciones escalables y limpias enfocadas en generar un impacto real en los procesos de negocio.",
