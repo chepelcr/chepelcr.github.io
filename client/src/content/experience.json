@@ -45,8 +45,8 @@
         "title": { "es": "Ingeniero de Software", "en": "Software Engineer" },
         "period": { "es": "Julio 2022 - Diciembre 2025", "en": "July 2022 - December 2025" },
         "responsibilities": {
-          "es": "Liderazgo de la migración de 17 microservicios de Java Spring Boot en Amazon ECS a Python en AWS Lambda, con soporte posterior al despliegue.\nDiseño de APIs REST en API Gateway y procesamiento asíncrono con Lambda, SQS y EventBridge para servicios de facturación electrónica.",
-          "en": "Led the migration of 17 microservices from Java Spring Boot on Amazon ECS to Python on AWS Lambda and provided post-release support.\nDesigned REST APIs on API Gateway and asynchronous processing with Lambda, SQS, and EventBridge for e-invoicing services."
+          "es": "Desde 2022 construí con el equipo la infraestructura en Amazon ECS y los microservicios en Java/Spring Boot. Lideré la migración de 17 servicios a Python en AWS Lambda, iniciada en septiembre de 2025, y di soporte tras el despliegue.\nDiseñé APIs REST en API Gateway y flujos asíncronos con SQS y EventBridge.",
+          "en": "Starting in 2022, I built the Amazon ECS infrastructure and Java/Spring Boot microservices with my team. I led the migration of 17 services to Python on AWS Lambda, starting in September 2025, and provided post-release support.\nDesigned REST APIs on API Gateway and asynchronous flows with SQS and EventBridge."
         },
         "achievements": {
           "es": "Reduje entre 70 % y 80 % los costos de infraestructura con Lambda sobre ARM64. La caché en Redis redujo entre 40 % y 60 % la carga de la base de datos.\nRedacté una guía de estandarización que redujo entre 40 % y 50 % el tiempo de cada migración.\nIntegré la facturación electrónica XML del Ministerio de Hacienda de Costa Rica para múltiples empresas.",
