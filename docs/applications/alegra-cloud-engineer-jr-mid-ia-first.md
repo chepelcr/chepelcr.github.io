@@ -62,5 +62,5 @@ Alegra busca a alguien que mantenga infraestructura AWS en producción, automati
 | `about.json`, `experience.json` | Interfaz abre la experiencia con arquitectura, migración y resultados. Se amplían Modas Laura con facturación, reportes y despliegue, y Pacific Code Labs con el alcance de Tsuru, su SDK y la integración del agente de Sóköl. Se usa el título descriptivo Ingeniero de Software para Pacific Code Labs. |
 | `skills.json` | AWS e infraestructura, CI/CD, herramientas backend, bases de datos y agentes de IA en orden de relevancia. |
 | `projects.json` | Evidencia de arquitectura y ejecución en las fichas de Tsuru, Sóköl y Ujtö del portafolio. Estos casos también quedan resumidos en la experiencia del PDF. |
-| `certifications.json`, `education.json`, `training.json` | Año de obtención de las dos credenciales AWS visible en el PDF. Formación priorizada en el grado universitario, Linux y seguridad y arquitectura AWS. |
+| `certifications.json`, `education.json`, `training.json` | Formación completa del CV original, con el grado universitario, el Bachillerato Internacional y Educación Media del Liceo de Costa Rica, todos los cursos de las tres instituciones y las cinco certificaciones registradas. El PDF muestra el año de obtención de las credenciales AWS. |
 | `seo.json` | Título y descripción de inicio coherentes con el perfil de la rama. |
