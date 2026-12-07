@@ -1,12 +1,12 @@
 {
   "description": {
-    "es": "Ingeniero de software especializado en AWS serverless y agentes de IA. Gestiono infraestructura con plantillas de CloudFormation y scripts de despliegue para desarrollo, staging y producción. Investigo errores con CloudWatch, registro tickets y resuelvo incidencias detectadas en pruebas o reportadas por usuarios. En Interfaz lideré la migración de 17 microservicios de ECS a Lambda y reduje los costos de infraestructura entre 70 % y 80 %.",
-    "en": "Software engineer specializing in AWS serverless and AI agents. I manage infrastructure with CloudFormation templates and deployment scripts for development, staging, and production. I investigate errors in CloudWatch, file tickets, and resolve issues found during testing or reported by users. At Interfaz I led the migration of 17 microservices from ECS to Lambda, cutting infrastructure costs by 70–80%."
+    "es": "Ingeniero de software con experiencia en AWS serverless y Azure AI Foundry. Con GitHub Actions publico frontends en GitHub Pages y despliego backends en AWS. Gestiono infraestructura con CloudFormation y scripts para desarrollo, staging y producción. Investigo y resuelvo incidencias con CloudWatch y tickets. En Interfaz lideré la migración de 17 microservicios de ECS a Lambda y reduje entre 70 % y 80 % el costo de infraestructura.",
+    "en": "Software engineer experienced in AWS serverless and Azure AI Foundry. I use GitHub Actions to publish frontends to GitHub Pages and deploy backends to AWS. I manage infrastructure with CloudFormation and scripts for development, staging, and production. I use CloudWatch and tickets to investigate and resolve incidents. At Interfaz I led the migration of 17 microservices from ECS to Lambda, cutting infrastructure costs by 70–80%."
   },
   "profileParagraphs": [
     {
-      "es": "Diseño APIs REST y servicios asíncronos en AWS. Gestiono infraestructura con plantillas de CloudFormation y AWS SAM y uso scripts para desplegar en desarrollo, staging y producción.",
-      "en": "I design REST APIs and asynchronous services on AWS. I manage infrastructure with CloudFormation and AWS SAM templates and use scripts to deploy to development, staging, and production."
+      "es": "Diseño APIs REST y servicios asíncronos en AWS. Gestiono infraestructura con plantillas de CloudFormation y AWS SAM y uso scripts para desplegar en desarrollo, staging y producción. Automatizo la publicación de frontends en GitHub Pages y los despliegues de backends en AWS con GitHub Actions.",
+      "en": "I design REST APIs and asynchronous services on AWS. I manage infrastructure with CloudFormation and AWS SAM templates and use scripts to deploy to development, staging, and production. I use GitHub Actions to automate frontend releases to GitHub Pages and backend deployments to AWS."
     },
     {
       "es": "En Tsuru mantengo servicios para facturación electrónica. En Sóköl conecto un agente de Azure AI Foundry con APIs FastAPI, y en Ujtö uso S3, SQS y Lambda para procesar transcripciones con Whisper.",
