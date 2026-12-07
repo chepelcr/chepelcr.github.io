@@ -53,29 +53,29 @@
     "id": "sokol",
     "title": { "es": "Sóköl", "en": "Sóköl" },
     "tagline": {
-      "es": "Normativa NFPA con inteligencia artificial",
-      "en": "NFPA fire code with artificial intelligence"
+      "es": "Agente de IA integrado con React y FastAPI",
+      "en": "AI agent integrated with React and FastAPI"
     },
     "description": {
-      "es": "Asistente bilingüe de Pacific Code Labs para profesionales de protección contra incendios y diseño eléctrico. Ayuda a evaluar requisitos NFPA, crear proyectos y generar diagramas unifilares preliminares. Usa Azure AI Foundry y una API FastAPI en AWS Lambda que valida las respuestas con Pydantic.",
-      "en": "Bilingual assistant from Pacific Code Labs for fire-protection and electrical design professionals. It helps assess NFPA requirements, create projects, and generate preliminary single-line diagrams. It uses Azure AI Foundry and a FastAPI backend on AWS Lambda that validates responses with Pydantic."
+      "es": "Integración de un agente versionado en Azure AI Foundry con FastAPI en AWS Lambda y una interfaz React/TypeScript. El backend envía contexto y reglas prefiltradas, valida el JSON con Pydantic y ejecuta las acciones autorizadas. React normaliza la respuesta y muestra el componente correspondiente.",
+      "en": "Integration of a versioned Azure AI Foundry agent with FastAPI on AWS Lambda and a React/TypeScript interface. The backend sends context and prefiltered rules, validates JSON with Pydantic, and executes authorized actions. React normalizes the response and renders the corresponding component."
     },
     "type": "AI Product",
     "image": "/media/brands/sokol.svg",
     "brandColor": "#b83b19",
-    "technologies": ["Azure AI Foundry", "FastAPI", "Pydantic", "AWS Lambda", "API Gateway", "CloudWatch", "Cognito", "Docker", "GitHub Actions"],
+    "technologies": ["Azure AI Foundry", "FastAPI", "Pydantic", "React", "TypeScript", "AWS Lambda", "API Gateway", "CloudWatch", "Cognito", "Docker", "GitHub Actions"],
     "features": [
       {
-        "es": "Evaluación de requisitos NFPA, creación de proyectos y generación de diagramas unifilares preliminares",
-        "en": "NFPA requirements assessment, project creation, and preliminary single-line diagrams"
+        "es": "Contrato JSON de cinco tipos de respuesta, con validación en el backend y componentes tipados en React",
+        "en": "JSON contract for five response types, with backend validation and typed React components"
       },
       {
         "es": "Demo pública de IA con límite de evaluaciones por visitante",
         "en": "Public AI demo with per-visitor evaluation limits"
       },
       {
-        "es": "Errores tipados para cuotas (402/429) y respuestas del agente normalizadas",
-        "en": "Typed quota errors (402/429) and normalized agent responses"
+        "es": "Reintento ante respuestas inválidas y respuesta de respaldo si falla la llamada al agente",
+        "en": "Retry on invalid responses and fallback when the agent call fails"
       },
       {
         "es": "Design system por tag de Git (v0.5) consumido por tres aplicaciones",
